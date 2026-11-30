@@ -11,6 +11,8 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
 
     public UnityEvent OnCorrectItem;
 
+    public UnityEvent OnWrongItem;
+
     public void OnDrop(PointerEventData eventData)
     {
         GameObject droppedGameobject = eventData.pointerDrag; 
@@ -21,6 +23,10 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
             {
                 OnCorrectItem.Invoke();
                 Destroy(droppedGameobject); //kanske skapa nån funktion till inventory slots som tar bort items
+            } 
+            else
+            {
+                OnWrongItem.Invoke();
             }
         } 
     
