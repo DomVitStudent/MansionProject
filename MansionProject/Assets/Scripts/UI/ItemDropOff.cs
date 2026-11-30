@@ -8,7 +8,6 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
 {
     [Header("Settings")]
     [SerializeField] private ItemBase correctItem;
-    [SerializeField] private ItemBase outcomeItem;
 
     public UnityEvent OnCorrectItem;
 
@@ -20,11 +19,10 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
         GameObject droppedGameobject = eventData.pointerDrag; 
         if (droppedGameobject != null)
         {
-            ItemBase gameobjectItem = droppedGameobject.GetComponent<ItemBase>();  
-            if (gameobjectItem == correctItem)
+            Item droppedItem = droppedGameobject.GetComponent<Item>();  
+            if (droppedItem != null && droppedItem.itemData == correctItem)
             {
                 OnCorrectItem.Invoke();
-                Destroy(droppedGameobject); //kanske skapa nån funktion till inventory slots som tar bort items
             } 
             else
             {

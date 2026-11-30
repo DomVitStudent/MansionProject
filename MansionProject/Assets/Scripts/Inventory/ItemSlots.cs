@@ -8,9 +8,11 @@ namespace Inventory
     public class ItemSlots : MonoBehaviour, IPointerClickHandler
     {
         //Data
-        public ItemBase heldItem;
+        public ItemBase heldItemData;
         [SerializeField] GameObject itemPrefab;
         public bool isSelected;
+
+        private GameObject currentItem = null;
         
         private InventoryManager inventoryManager;
         
@@ -21,10 +23,15 @@ namespace Inventory
         
         public void AddItem(ItemBase item)
         {
-            GameObject newItem = Instantiate(itemPrefab, this.transform);
-            newItem.GetComponent<Item>().SetItem(item, item.itemIcon);
+            if (currentItem != null)
+            {
+                Destroy(currentItem);
+            }
+            currentItem = Instantiate(itemPrefab, this.transform);
+            currentItem.GetComponent<Item>().SetItem(item, item.itemIcon);
 
-            heldItem = item;
+
+            heldItemData = item;
         }
 
         public void OnPointerClick(PointerEventData eventData)
@@ -37,14 +44,20 @@ namespace Inventory
 
         public void OnLeftClick()
         { 
-            if (heldItem)
+            if (heldItemData)
             {
                 inventoryManager.DeselectAllSlots();
                 isSelected = true;
 
-                inventoryManager.ShowItem(heldItem);
+                inventoryManager.ShowItem(heldItemData);
             }
           
+        } 
+        public void ClearSlot()
+        {
+            heldItemData = null;
+
+            Destroy(currentItem);
         }
         
     }

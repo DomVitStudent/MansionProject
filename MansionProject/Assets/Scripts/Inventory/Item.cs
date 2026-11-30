@@ -7,13 +7,13 @@ public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHand
 {
     [SerializeField] private Image image;
 
-    private ItemBase item;
+    public ItemBase itemData { get; private set; }
 
     private Transform initalTransform;
 
     public void SetItem(ItemBase itemInfo, Sprite itemImage)
     {
-        item = itemInfo;
+        itemData = itemInfo;
         image.sprite = itemImage;
     }
     public void OnDrag(PointerEventData eventData)
@@ -28,13 +28,18 @@ public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHand
         Debug.Log("OnBeginDrag");
         initalTransform = transform.parent; 
         transform.SetParent(transform.root);
-        transform.SetAsLastSibling();
+        transform.SetAsLastSibling(); 
+
+        image.raycastTarget = false;
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
         Debug.Log("OnEndDrag"); 
         transform.SetParent(initalTransform);
+
+
+        image.raycastTarget = true;
     }
     
 }
