@@ -22,7 +22,7 @@ public class Dialogue : MonoBehaviour
 
     [Header("Typewriter effect")]
     [SerializeField] private float charactersPerSecond = 20f;
-    private Coroutine _typingCoroutine;
+    private Coroutine _typingCoroutine; 
 
     [SerializeField] private TextMeshProUGUI TextBox;
     private void Start()
@@ -76,6 +76,17 @@ public class Dialogue : MonoBehaviour
 
         _typingCoroutine = StartCoroutine(TypeText());
     }
+    public void SkipDialogue()
+    {
+        if (_typingCoroutine != null)
+        {
+            StopCoroutine(_typingCoroutine);
+            _typingCoroutine = null;
+        }
+
+        TextBox.maxVisibleCharacters = TextBox.textInfo.characterCount;
+
+    }
 
     private IEnumerator TypeText()
     {
@@ -96,8 +107,16 @@ public class Dialogue : MonoBehaviour
     void Update()
     {
         if (Input.GetKeyDown(KeyCode.E) ||  Input.GetKeyDown(KeyCode.Mouse0))
-        {
-            NextDialogue();
+        { 
+            if (_typingCoroutine != null)
+            {
+                SkipDialogue();
+            } 
+            else
+            {
+                NextDialogue();
+            }
+    
         }
     }
 }

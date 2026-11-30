@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 81ded8d25d3c92d4a9a0e176a90e6d27, type: 3}
-  m_Name: Paper
+  m_Name: Piece of Paper (updated)
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
-  itemName: Piece of Paper
-  itemDescription: I can't read the paper
+  itemName: Piece of Paper (updated)
+  itemDescription: "It says: \u201CThe key lies under the duck.\u201D"
   itemIcon: {fileID: 5708238958436364536, guid: 025828bcf4ff25741a0f83959335632f, type: 3}
