@@ -5,10 +5,10 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace Inventory
 {
-    public class ItemSlots : MonoBehaviour, IPointerClickHandler
+    public class ItemSlots : MonoBehaviour, IPointerClickHandler, IDropHandler
     {
         //Data
-        public ItemBase heldItemData;
+        public ItemBase HeldItem { get; private set; }
         [SerializeField] GameObject itemPrefab;
         public bool isSelected;
 
@@ -28,10 +28,10 @@ namespace Inventory
                 Destroy(currentItem);
             }
             currentItem = Instantiate(itemPrefab, this.transform);
-            currentItem.GetComponent<Item>().SetItem(item, item.itemIcon);
+            currentItem.GetComponent<Item>().Initialize(item, this);
 
 
-            heldItemData = item;
+            HeldItem = item;
         }
 
         public void OnPointerClick(PointerEventData eventData)
@@ -44,21 +44,38 @@ namespace Inventory
 
         public void OnLeftClick()
         { 
-            if (heldItemData)
+            if (HeldItem)
             {
                 inventoryManager.DeselectAllSlots();
                 isSelected = true;
 
-                inventoryManager.ShowItem(heldItemData);
+                inventoryManager.ShowItem(HeldItem);
             }
           
         } 
         public void ClearSlot()
         {
-            heldItemData = null;
+            HeldItem = null;
 
             Destroy(currentItem);
         }
-        
+        public void OnDrop(PointerEventData eventData)
+        {
+            Debug.Log("IT DROPPED!!");
+            if (HeldItem == null || eventData.pointerDrag == null) return;
+
+            if (eventData.pointerDrag.TryGetComponent(out Item draggedItem))
+            {
+                if (draggedItem.OriginSlot == this) return;
+
+                if (HeldItem.TryCombine(draggedItem.ItemData, out ItemBase output) ||
+                    draggedItem.ItemData.TryCombine(HeldItem, out output))
+                {
+                    draggedItem.OriginSlot.ClearSlot();
+                    AddItem(output);
+                }
+            }
+        }
+
     }
 }

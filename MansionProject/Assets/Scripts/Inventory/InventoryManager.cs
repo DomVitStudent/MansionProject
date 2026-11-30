@@ -33,7 +33,7 @@ namespace Inventory
             for (int i = 0; i < itemSlots.Length; i++)
             {
 
-                if (itemSlots[i].heldItemData == null)
+                if (itemSlots[i].HeldItem == null)
                 {
                     itemSlots[i].AddItem(item);
                     Debug.Log("adding item");
@@ -62,7 +62,7 @@ namespace Inventory
             for (int i = 0; i < itemSlots.Length; i++)
             {
 
-                if (itemSlots[i].heldItemData == item)
+                if (itemSlots[i].HeldItem == item)
                 {
                     itemSlots[i].ClearSlot();
                     Debug.Log("removing");

@@ -1,45 +1,58 @@
+using Inventory;
+using NUnit.Framework.Interfaces;
 using System;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHandler
+public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHandler, IDropHandler
 {
     [SerializeField] private Image image;
 
-    public ItemBase itemData { get; private set; }
+    public ItemBase ItemData { get; private set; }
+    public ItemSlots OriginSlot { get; private set; }
 
     private Transform initalTransform;
 
-    public void SetItem(ItemBase itemInfo, Sprite itemImage)
+    public void Initialize(ItemBase itemInfo, ItemSlots slot)
     {
-        itemData = itemInfo;
-        image.sprite = itemImage;
+        ItemData = itemInfo;
+        image.sprite = itemInfo.itemIcon;
+        OriginSlot = slot;
     }
     public void OnDrag(PointerEventData eventData)
     {
         Debug.Log("OnDrag");
         transform.position = Input.mousePosition;
     }
-    
-    
+
+
     public void OnBeginDrag(PointerEventData eventData)
     {
         Debug.Log("OnBeginDrag");
-        initalTransform = transform.parent; 
+        initalTransform = transform.parent;
         transform.SetParent(transform.root);
-        transform.SetAsLastSibling(); 
+        transform.SetAsLastSibling();
 
         image.raycastTarget = false;
     }
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        Debug.Log("OnEndDrag"); 
+        Debug.Log("OnEndDrag");
         transform.SetParent(initalTransform);
 
 
         image.raycastTarget = true;
     }
-    
+
+    public void OnDrop(PointerEventData eventData)
+    {
+        if (transform.parent != null)
+        {
+            transform.parent.GetComponentInParent<IDropHandler>()?.OnDrop(eventData); //gör så vi kan droppa items på slots igenom andra item images
+        }
+    }
 }
+
+  
