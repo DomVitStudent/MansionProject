@@ -2020,7 +2020,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   correctItem: {fileID: 0}
-  outcomeItem: {fileID: 0}
   OnCorrectItem:
     m_PersistentCalls:
       m_Calls: []
@@ -3397,10 +3396,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemDropOff
   correctItem: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
-  outcomeItem: {fileID: 11400000, guid: 759314f3c0a6ac448a24591bcf004e66, type: 2}
   OnCorrectItem:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 1975901655}
+        m_TargetAssemblyTypeName: Inventory.InventoryManager, Assembly-CSharp
+        m_MethodName: RemoveItem
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ItemBase, Assembly-CSharp
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "I can make out the words now! : \u201CThe key lies under
+            the duck.\u201D :  ...What the hell is that supposed to mean?"
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
         m_MethodName: InteractDialogue
@@ -3408,6 +3419,19 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: "I can make out the words now! : \u201CThe key lies under
+            the duck.\u201D :  ...What the hell is that supposed to mean?"
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1975901655}
+        m_TargetAssemblyTypeName: Inventory.InventoryManager, Assembly-CSharp
+        m_MethodName: AddItem
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 11400000, guid: 759314f3c0a6ac448a24591bcf004e66, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ItemBase, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "I can make out the words now! : \u201CThe key lies under
@@ -3868,6 +3892,18 @@ PrefabInstance:
       propertyPath: itemPrefab
       value: 
       objectReference: {fileID: 5550648584144603939, guid: 691283fea5a6e4949947cb8badfd1425, type: 3}
+    - target: {fileID: 4622210690996158982, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: ownedItems.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4622210690996158982, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: 'ownedItems.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 8dff076a8bf610140ac687eb1039bbcf, type: 2}
+    - target: {fileID: 4622210690996158982, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: 'ownedItems.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
     - target: {fileID: 5235023463755311317, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
