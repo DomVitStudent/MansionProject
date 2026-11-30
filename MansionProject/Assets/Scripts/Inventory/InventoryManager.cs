@@ -9,8 +9,9 @@ namespace Inventory
 {
     public class InventoryManager : MonoBehaviour
     {
-        private bool menuActivated = false;
         public ItemSlots[] itemSlots;
+
+      
 
         [SerializeField] private List<ItemBase> ownedItems = new List<ItemBase>();
 
@@ -35,6 +36,7 @@ namespace Inventory
                 if (itemSlots[i].heldItem == null)
                 {
                     itemSlots[i].AddItem(item);
+                    Debug.Log("adding item");
                     return;
                 }
                 
@@ -46,7 +48,6 @@ namespace Inventory
         {
             for (int i = 0; i < itemSlots.Length; i++)
             {
-                itemSlots[i].selectedShader.SetActive(false);
                 itemSlots[i].isSelected = false;
             }
         } 

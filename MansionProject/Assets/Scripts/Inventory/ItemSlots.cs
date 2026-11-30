@@ -1,4 +1,5 @@
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -8,9 +9,7 @@ namespace Inventory
     {
         //Data
         public ItemBase heldItem;
-
-        [SerializeField] private Image itemImage;
-        public GameObject selectedShader;
+        [SerializeField] GameObject itemPrefab;
         public bool isSelected;
         
         private InventoryManager inventoryManager;
@@ -22,8 +21,10 @@ namespace Inventory
         
         public void AddItem(ItemBase item)
         {
+            GameObject newItem = Instantiate(itemPrefab, this.transform);
+            newItem.GetComponent<Item>().SetItem(item, item.itemIcon);
+
             heldItem = item;
-            itemImage.sprite = item.itemIcon;
         }
 
         public void OnPointerClick(PointerEventData eventData)
@@ -39,7 +40,6 @@ namespace Inventory
             if (heldItem)
             {
                 inventoryManager.DeselectAllSlots();
-                selectedShader.SetActive(true);
                 isSelected = true;
 
                 inventoryManager.ShowItem(heldItem);

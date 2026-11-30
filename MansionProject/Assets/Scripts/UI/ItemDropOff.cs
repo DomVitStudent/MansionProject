@@ -1,3 +1,4 @@
+using System;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
@@ -15,6 +16,7 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
 
     public void OnDrop(PointerEventData eventData)
     {
+        Debug.Log("dropped");
         GameObject droppedGameobject = eventData.pointerDrag; 
         if (droppedGameobject != null)
         {
