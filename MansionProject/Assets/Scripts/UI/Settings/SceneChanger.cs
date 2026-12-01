@@ -4,7 +4,8 @@ using UnityEngine.SceneManagement;
 public enum Scenes
 {
     MainMenuScene,
-    GameScene,
+    Level1Scene, 
+    Level2Scene,
 }
 public class SceneChanger : MonoBehaviour
 {

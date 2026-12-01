@@ -15,3 +15,5 @@ MonoBehaviour:
   itemName: Torn Paper Piece
   itemDescription: A torn piece of paper. I can't make out the words on it.
   itemIcon: {fileID: 3392062677753803607, guid: da10021cd1097734a9cfd34d4123c7b5, type: 3}
+  combinationItem: {fileID: 11400000, guid: 99e1502f2c057dd4d90e9def27e1029b, type: 2}
+  ItemOutput: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}

@@ -1,17 +1,18 @@
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace Inventory
 {
-    public class ItemSlots : MonoBehaviour, IPointerClickHandler
+    public class ItemSlots : MonoBehaviour, IPointerClickHandler, IDropHandler
     {
         //Data
-        public ItemBase heldItem;
-
-        [SerializeField] private Image itemImage;
-        public GameObject selectedShader;
+        public ItemBase HeldItem { get; private set; }
+        [SerializeField] GameObject itemPrefab;
         public bool isSelected;
+
+        private GameObject currentItem = null;
         
         private InventoryManager inventoryManager;
         
@@ -22,8 +23,15 @@ namespace Inventory
         
         public void AddItem(ItemBase item)
         {
-            heldItem = item;
-            itemImage.sprite = item.itemIcon;
+            if (currentItem != null)
+            {
+                Destroy(currentItem);
+            }
+            currentItem = Instantiate(itemPrefab, this.transform);
+            currentItem.GetComponent<Item>().Initialize(item, this);
+
+
+            HeldItem = item;
         }
 
         public void OnPointerClick(PointerEventData eventData)
@@ -36,16 +44,38 @@ namespace Inventory
 
         public void OnLeftClick()
         { 
-            if (heldItem)
+            if (HeldItem)
             {
                 inventoryManager.DeselectAllSlots();
-                selectedShader.SetActive(true);
                 isSelected = true;
 
-                inventoryManager.ShowItem(heldItem);
+                inventoryManager.ShowItem(HeldItem);
             }
           
+        } 
+        public void ClearSlot()
+        {
+            HeldItem = null;
+
+            Destroy(currentItem);
         }
-        
+        public void OnDrop(PointerEventData eventData)
+        {
+            Debug.Log("IT DROPPED!!");
+            if (HeldItem == null || eventData.pointerDrag == null) return;
+
+            if (eventData.pointerDrag.TryGetComponent(out Item draggedItem))
+            {
+                if (draggedItem.OriginSlot == this) return;
+
+                if (HeldItem.TryCombine(draggedItem.ItemData, out ItemBase output) ||
+                    draggedItem.ItemData.TryCombine(HeldItem, out output))
+                {
+                    draggedItem.OriginSlot.ClearSlot();
+                    AddItem(output);
+                }
+            }
+        }
+
     }
 }

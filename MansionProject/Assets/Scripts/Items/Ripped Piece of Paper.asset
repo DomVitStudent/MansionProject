@@ -15,3 +15,5 @@ MonoBehaviour:
   itemName: Ripped Piece of Paper
   itemDescription: A ripped piece of paper. I can't seem to read what's on it.
   itemIcon: {fileID: 8977058727753194845, guid: 40f4342214c5d4c42b0499e78a45e91d, type: 3}
+  combinationItem: {fileID: 11400000, guid: 8dff076a8bf610140ac687eb1039bbcf, type: 2}
+  ItemOutput: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
