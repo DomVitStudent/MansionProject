@@ -61,8 +61,11 @@ namespace Inventory
         }
         public void OnDrop(PointerEventData eventData)
         {
-            Debug.Log("IT DROPPED!!");
-            if (HeldItem == null || eventData.pointerDrag == null) return;
+            if (HeldItem == null || eventData.pointerDrag == null)
+            {
+                return;
+            }
+        
 
             if (eventData.pointerDrag.TryGetComponent(out Item draggedItem))
             {

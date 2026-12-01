@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Events;
 
 [CreateAssetMenu(fileName = "Item", menuName = "AddItemData/ItemBase")]
 public class ItemBase : ScriptableObject
@@ -18,7 +19,10 @@ public class ItemBase : ScriptableObject
     public ItemBase combinationItem;
 
     [SerializeField]
-    public ItemBase ItemOutput; 
+    public ItemBase ItemOutput;
+
+    [SerializeField]
+    public string outputMessage;
 
     public bool TryCombine(ItemBase otherItem, out ItemBase result)
     {
