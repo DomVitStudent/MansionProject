@@ -34,7 +34,17 @@ public class SettingsMenuManager : MonoBehaviour
         resDropDown.AddOptions(resolutionsStringList);
     }
 
-    // Update is called once per frame
+    public void ChangeResolution()
+    {
+        selectedResolution = resDropDown.value;
+        Screen.SetResolution(selectedResolutionList[selectedResolution].width, selectedResolutionList[selectedResolution].height, isFullScreen);
+    } 
+
+    public void ChangeFullScreen()
+    {
+        isFullScreen = fullScreenToggle.isOn;
+        Screen.SetResolution(selectedResolutionList[selectedResolution].width, selectedResolutionList[selectedResolution].height, isFullScreen);
+    }
     void Update()
     {
         
