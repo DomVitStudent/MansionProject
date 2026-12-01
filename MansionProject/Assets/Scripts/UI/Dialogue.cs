@@ -58,21 +58,20 @@ public class Dialogue : MonoBehaviour
     }
     public void InteractDialogue(string Text )
     {
-        List<string> dialouge = Text.Split(" : ").ToList(); //denna är lite buggad men låter ha flera lines för interact
+        List<string> dialouge = Text.Split(" : ").ToList(); 
         StartDialogue(dialouge);
     }
     private void ShowText(string text) //typewriter effect: https://blog.febucci.com/2026/05/how-to-make-a-typewriter-effect-in-unity-with-textmeshpro/
     { 
-        // Stop any existing typing before starting a new one
+    
         if (_typingCoroutine != null)
             StopCoroutine(_typingCoroutine);
 
-        // set the entire text once, but make it hidden
+
         TextBox.text = text;
         TextBox.maxVisibleCharacters = 0;
 
-        // Force TMP to parse the text and compute character count
-        TextBox.ForceMeshUpdate(); // might not be necessary in all cases
+        TextBox.ForceMeshUpdate(); 
 
         _typingCoroutine = StartCoroutine(TypeText());
     }
