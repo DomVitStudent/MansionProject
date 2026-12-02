@@ -1263,7 +1263,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5673199725656346599, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5898696805339278401, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_LocalScale.x
@@ -2335,16 +2335,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 276666343}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d3db6c7778a0f994ab3af8b14662de39, type: 3}
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: '::'
-  correctItem: {fileID: 0}
-  OnCorrectItem:
-    m_PersistentCalls:
-      m_Calls: []
-  OnWrongItem:
-    m_PersistentCalls:
-      m_Calls: []
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!224 &286584618 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4303849319105657145, guid: 409af4d195cfc8341977676357338427, type: 3}
@@ -2501,6 +2495,7 @@ GameObject:
   - component: {fileID: 337719119}
   - component: {fileID: 337719118}
   - component: {fileID: 337719117}
+  - component: {fileID: 337719120}
   m_Layer: 0
   m_Name: CodeOpen
   m_TagString: Untagged
@@ -2610,6 +2605,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 337719120}
+        m_TargetAssemblyTypeName: ChangeCursor, Assembly-CSharp
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 0
 --- !u!114 &337719118
 MonoBehaviour:
@@ -2649,6 +2656,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 337719115}
   m_CullTransparentMesh: 1
+--- !u!114 &337719120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 337719115}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1001 &465439319
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2820,6 +2840,7 @@ GameObject:
   - component: {fileID: 469073521}
   - component: {fileID: 469073520}
   - component: {fileID: 469073519}
+  - component: {fileID: 469073522}
   m_Layer: 0
   m_Name: LeftDrawer
   m_TagString: Untagged
@@ -2976,6 +2997,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 469073517}
   m_CullTransparentMesh: 1
+--- !u!114 &469073522
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 469073517}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &512383917
 GameObject:
   m_ObjectHideFlags: 0
@@ -5973,6 +6007,7 @@ GameObject:
   - component: {fileID: 1294958815}
   - component: {fileID: 1294958814}
   - component: {fileID: 1294958813}
+  - component: {fileID: 1294958816}
   m_Layer: 0
   m_Name: StepDown
   m_TagString: Untagged
@@ -6094,6 +6129,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1294958811}
   m_CullTransparentMesh: 1
+--- !u!114 &1294958816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1294958811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &1297505179
 GameObject:
   m_ObjectHideFlags: 0
@@ -6330,6 +6378,7 @@ GameObject:
   - component: {fileID: 1372607501}
   - component: {fileID: 1372607500}
   - component: {fileID: 1372607499}
+  - component: {fileID: 1372607502}
   m_Layer: 0
   m_Name: StepUp
   m_TagString: Untagged
@@ -6451,6 +6500,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1372607497}
   m_CullTransparentMesh: 1
+--- !u!114 &1372607502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372607497}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &1397392595
 GameObject:
   m_ObjectHideFlags: 0
