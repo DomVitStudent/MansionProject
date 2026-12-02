@@ -9104,6 +9104,67 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e8c56358d4674064a9eb796f1dd645b0, type: 3}
+--- !u!1001 &5888994281915126506
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.65486
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.36308
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1720651769149749118, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2767146291074902707, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_Name
+      value: MusicPlayer
+      objectReference: {fileID: 0}
+    - target: {fileID: 8872596012809272437, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 2f74f1b6d4160e04181c8bccfc2adb1d, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 72859afa817ae6a43bec7c719b24f626, type: 3}
 --- !u!1001 &6961759574952142727
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9209,6 +9270,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+--- !u!114 &6961759574952142728 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+  m_PrefabInstance: {fileID: 6961759574952142727}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3820deb1fd2b80642af0228362887e09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
 --- !u!1001 &8103924454517930002
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9347,24 +9419,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 6842174}
+      objectReference: {fileID: 6961759574952142728}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6842174}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -9375,19 +9447,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: InteractDialogue
-      objectReference: {fileID: 0}
-    - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
-      propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: ChangeScene
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
+      propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: InteractDialogue
+      objectReference: {fileID: 0}
+    - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: Dialogue, Assembly-CSharp
+      value: SceneChanger, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: SceneChanger, Assembly-CSharp
+      value: Dialogue, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6864736051640513525, guid: c8f5a2975b495a14f863cb0e7201ede2, type: 3}
       propertyPath: OnPuzzleComplete.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
@@ -9426,3 +9498,4 @@ SceneRoots:
   - {fileID: 33235205}
   - {fileID: 908120091}
   - {fileID: 1030261752}
+  - {fileID: 5888994281915126506}
