@@ -56,8 +56,4 @@ public class SceneChanger : MonoBehaviour
             fadeImage.enabled =false;
         }
     }
-    public void ExitGame()
-    {
-        Application.Quit();
-    }
 }

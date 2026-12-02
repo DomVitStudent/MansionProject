@@ -8645,7 +8645,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1090408250733204867, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Name
-      value: ---MainMenu UI---
+      value: ---PauseMenu UI---
       objectReference: {fileID: 0}
     - target: {fileID: 7438760176583044638, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Enabled
