@@ -1330,6 +1330,7 @@ GameObject:
   - component: {fileID: 897530421779082984}
   - component: {fileID: 8623849562105736794}
   - component: {fileID: 8700016215630021558}
+  - component: {fileID: 846716760010584746}
   m_Layer: 5
   m_Name: InventoryOpen
   m_TagString: Untagged
@@ -1499,6 +1500,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &846716760010584746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8734368958518957649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1001 &1374045801297294724
 PrefabInstance:
   m_ObjectHideFlags: 0
