@@ -10007,7 +10007,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3392062677753803607, guid: da10021cd1097734a9cfd34d4123c7b5, type: 3}
+  m_Sprite: {fileID: -4142078454803615993, guid: 39eac43bb1494224484b06c8622dc8de, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -10761,7 +10761,7 @@ PrefabInstance:
     - target: {fileID: 2941677068534634387, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 8977058727753194845, guid: 9c6d06848629de74ead4e24b86d16451, type: 3}
+      objectReference: {fileID: -8941686314162044625, guid: 5b0beac1613d27743ad00bf3f9be38f4, type: 3}
     - target: {fileID: 2941677068534634387, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_Color.a
       value: 1

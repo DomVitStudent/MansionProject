@@ -45,8 +45,5 @@ public class SettingsMenuManager : MonoBehaviour
         isFullScreen = fullScreenToggle.isOn;
         Screen.SetResolution(selectedResolutionList[selectedResolution].width, selectedResolutionList[selectedResolution].height, isFullScreen);
     }
-    public void ExitGame()
-    {
-        Application.Quit();
-    }
+
 }
