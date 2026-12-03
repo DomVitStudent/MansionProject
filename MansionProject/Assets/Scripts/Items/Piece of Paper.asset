@@ -16,4 +16,7 @@ MonoBehaviour:
   itemDescription: "I\u2019ve put the pieces together, but I still can\u2019t make
     out what the words say. I wonder if there is something in the room I could use
     to help."
-  itemIcon: {fileID: 5708238958436364536, guid: 025828bcf4ff25741a0f83959335632f, type: 3}
+  itemIcon: {fileID: -3078072528844069720, guid: 9f8263bee7f972d43ade62104f1c8f92, type: 3}
+  combinationItem: {fileID: 0}
+  ItemOutput: {fileID: 0}
+  outputMessage: 

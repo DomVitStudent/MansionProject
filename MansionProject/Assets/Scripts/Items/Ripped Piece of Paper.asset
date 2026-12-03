@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
   itemName: Ripped Piece of Paper
   itemDescription: A ripped piece of paper. I can't seem to read what's on it.
-  itemIcon: {fileID: 8977058727753194845, guid: 40f4342214c5d4c42b0499e78a45e91d, type: 3}
+  itemIcon: {fileID: -4142078454803615993, guid: 39eac43bb1494224484b06c8622dc8de, type: 3}
   combinationItem: {fileID: 11400000, guid: 8dff076a8bf610140ac687eb1039bbcf, type: 2}
   ItemOutput: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
   outputMessage: 

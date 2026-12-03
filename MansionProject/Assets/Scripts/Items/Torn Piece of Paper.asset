@@ -14,6 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
   itemName: Torn Paper Piece
   itemDescription: A torn piece of paper. I can't make out the words on it.
-  itemIcon: {fileID: 3392062677753803607, guid: da10021cd1097734a9cfd34d4123c7b5, type: 3}
+  itemIcon: {fileID: -8941686314162044625, guid: 5b0beac1613d27743ad00bf3f9be38f4, type: 3}
   combinationItem: {fileID: 11400000, guid: 99e1502f2c057dd4d90e9def27e1029b, type: 2}
   ItemOutput: {fileID: 11400000, guid: 7c3eb55096c2f0947ae3935f0d74ce68, type: 2}
+  outputMessage: 
