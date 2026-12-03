@@ -440,6 +440,7 @@ GameObject:
   - component: {fileID: 1232106064046446392}
   - component: {fileID: 6727862009696712375}
   - component: {fileID: 8835162294045207351}
+  - component: {fileID: 2844112145559196516}
   m_Layer: 0
   m_Name: StepUp
   m_TagString: Untagged
@@ -561,6 +562,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2844112145559196516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1502966202010081950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &1826649145177749226
 GameObject:
   m_ObjectHideFlags: 0
@@ -903,6 +917,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5fa46b430414af4eaa439dac8415dcd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  rewardItem: {fileID: 0}
   OnPuzzleComplete:
     m_PersistentCalls:
       m_Calls: []
@@ -923,6 +938,7 @@ GameObject:
   - component: {fileID: 3619403093855771192}
   - component: {fileID: 2387649713401850512}
   - component: {fileID: 8080326724803308222}
+  - component: {fileID: 1825066247297198960}
   m_Layer: 0
   m_Name: StepDown
   m_TagString: Untagged
@@ -1044,6 +1060,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1825066247297198960
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2970959849801315058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &3348251501576555962
 GameObject:
   m_ObjectHideFlags: 0
@@ -1056,6 +1085,7 @@ GameObject:
   - component: {fileID: 7669743394911451218}
   - component: {fileID: 5842331317053240708}
   - component: {fileID: 1492894221972202318}
+  - component: {fileID: 3051580495787549690}
   m_Layer: 0
   m_Name: StepUp
   m_TagString: Untagged
@@ -1177,6 +1207,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &3051580495787549690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3348251501576555962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &3544431923935206673
 GameObject:
   m_ObjectHideFlags: 0
@@ -1343,6 +1386,7 @@ GameObject:
   - component: {fileID: 8376726019728437375}
   - component: {fileID: 2025361048956980651}
   - component: {fileID: 6671427752779842388}
+  - component: {fileID: 5337983203629246376}
   m_Layer: 0
   m_Name: StepDown
   m_TagString: Untagged
@@ -1464,6 +1508,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5337983203629246376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3854972313411593365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &4399742998863871701
 GameObject:
   m_ObjectHideFlags: 0
@@ -1476,6 +1533,7 @@ GameObject:
   - component: {fileID: 6992742477223870617}
   - component: {fileID: 8512179620330691666}
   - component: {fileID: 6783287741892764950}
+  - component: {fileID: 8703316056861878937}
   m_Layer: 0
   m_Name: StepUp
   m_TagString: Untagged
@@ -1597,6 +1655,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8703316056861878937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4399742998863871701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &4441454908927757829
 GameObject:
   m_ObjectHideFlags: 0
@@ -1609,6 +1680,7 @@ GameObject:
   - component: {fileID: 3864015096191168529}
   - component: {fileID: 6384554039152305288}
   - component: {fileID: 2938783895758974290}
+  - component: {fileID: 8662945919133936886}
   m_Layer: 0
   m_Name: StepDown
   m_TagString: Untagged
@@ -1730,6 +1802,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &8662945919133936886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4441454908927757829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1eef01d73279544480b608e95ac48d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
+  modeOfCursor: 1
 --- !u!1 &7714048731675124611
 GameObject:
   m_ObjectHideFlags: 0

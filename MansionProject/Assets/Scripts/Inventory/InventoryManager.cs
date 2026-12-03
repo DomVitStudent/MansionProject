@@ -13,7 +13,7 @@ namespace Inventory
 
       
 
-        [SerializeField] private List<ItemBase> ownedItems = new List<ItemBase>();
+        [SerializeField] public static List<ItemBase> ownedItems = new List<ItemBase>();
 
         public Image itemDescriptionImage;
         public TMP_Text itemDescriptionName;
@@ -33,9 +33,10 @@ namespace Inventory
             for (int i = 0; i < itemSlots.Length; i++)
             {
 
-                if (itemSlots[i].heldItemData == null)
+                if (itemSlots[i].HeldItem == null)
                 {
-                    itemSlots[i].AddItem(item);
+                    itemSlots[i].AddItem(item); 
+                    ownedItems.Add(item);
                     Debug.Log("adding item");
                     return;
                 }
@@ -62,8 +63,9 @@ namespace Inventory
             for (int i = 0; i < itemSlots.Length; i++)
             {
 
-                if (itemSlots[i].heldItemData == item)
-                {
+                if (itemSlots[i].HeldItem == item)
+                {  
+                    ownedItems.Remove(item);
                     itemSlots[i].ClearSlot();
                     Debug.Log("removing");
                     return;

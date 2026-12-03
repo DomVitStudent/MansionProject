@@ -1,6 +1,8 @@
 using NUnit.Framework;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 public enum Scenes
 {
     MainMenuScene,
@@ -11,13 +13,47 @@ public class SceneChanger : MonoBehaviour
 {
     [Header("Scene you wanna change to")]
     [SerializeField] private Scenes targetScene;
+
+    [Header("Fade Settings")]
+    [SerializeField] private Image fadeImage;
+    [SerializeField] private CanvasGroup canvasGroup;
+
+    private void Start()
+    {
+        StartCoroutine(BlackFade(1, 0, 3, 0));
+    }
+
     public void ChangeScene()
     {
+        StartCoroutine( StartSceneChangeTransition());
+    }
+    private IEnumerator StartSceneChangeTransition()
+    { 
+        yield return StartCoroutine(BlackFade(0, 1, 3, 0));
         SceneManager.LoadScene(targetScene.ToString());
     } 
 
-    public void ExitGame()
+    private IEnumerator BlackFade(float strAlpha, float endAlpha, float duration, float delayBeforeFade)
     {
-        Application.Quit();
+        Debug.Log("starting fade");
+        fadeImage.enabled = true;
+        canvasGroup.alpha = strAlpha;
+        yield return null;
+        yield return new WaitForSeconds(delayBeforeFade);
+        float timeElapsed = 0;
+            while (timeElapsed < duration)
+        { 
+            timeElapsed += Time.deltaTime;
+            float fadePercentage = timeElapsed/duration; 
+            fadePercentage = Mathf.Clamp01(fadePercentage); 
+            canvasGroup.alpha = Mathf.Lerp(strAlpha, endAlpha, fadePercentage);
+            yield return null;
+        }
+
+        canvasGroup.alpha = endAlpha; 
+        if (endAlpha <= 0)
+        {
+            fadeImage.enabled =false;
+        }
     }
 }

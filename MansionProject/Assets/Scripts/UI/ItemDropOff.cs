@@ -20,9 +20,10 @@ public class ItemDropOff : MonoBehaviour, IDropHandler
         if (droppedGameobject != null)
         {
             Item droppedItem = droppedGameobject.GetComponent<Item>();  
-            if (droppedItem != null && droppedItem.itemData == correctItem)
+            if (droppedItem != null && droppedItem.ItemData == correctItem)
             {
-                OnCorrectItem.Invoke();
+                OnCorrectItem.Invoke(); 
+                
             } 
             else
             {
