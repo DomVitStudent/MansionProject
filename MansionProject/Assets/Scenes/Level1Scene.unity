@@ -679,7 +679,8 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "There\u2019s a section of a newspaper here. : 03/10/1986,
-            ORDER TO EVACUATE : The rest has been torn off\u2026"
+            ORDER TO EVACUATE : The rest has been torn off. : ...Thankfully, me and
+            dad didn\u2019t have to move."
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &41487165
@@ -1060,8 +1061,16 @@ PrefabInstance:
       value: Bulletin
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'interactDialogue.Array.data[0]'
-      value: "The board is covered in red string. Creepy\u2026"
+      value: The board is covered in red string.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: 'interactDialogue.Array.data[1]'
+      value: Why would you have this, dad?
       objectReference: {fileID: 0}
     - target: {fileID: 2415956041419779794, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SortingOrder
@@ -1994,8 +2003,8 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: "What\u2019s a picture like this doing here? : The owner
-            of this place must\u2019ve lost it\u2026 "
+          m_StringArgument: "What\u2019s a picture like this doing here? : Dad must\u2019ve
+            lost it\u2026"
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &273814522
@@ -3300,8 +3309,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1331633806293584159, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
-      value: 'A stack of papers documenting the recent development of moss in the
-        area. :  Boooring.'
+      value: 'A stack of papers documenting the recent development of radiation in
+        the area. : Is this what dad has been researching all this time?'
       objectReference: {fileID: 0}
     - target: {fileID: 2551333561192048322, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_Pivot.x
@@ -4817,7 +4826,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'interactDialogue.Array.data[0]'
-      value: The bed where I woke up. Surprisingly comfy.
+      value: "Dad\u2019s bed. It\u2019s surprisingly comfy."
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: OnInteract.m_PersistentCalls.m_Calls.Array.size
@@ -4973,7 +4982,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'interactDialogue.Array.data[1]'
-      value: Hmm. Cute jacket. I wonder where I got it from.
+      value: ...I wonder if other girls my age wear this?
       objectReference: {fileID: 0}
     - target: {fileID: 2415956041419779794, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SortingOrder
@@ -8024,7 +8033,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'interactDialogue.Array.data[0]'
-      value: "There\u2019s a layer of dust on the desk. Yuck!"
+      value: "There\u2019s coffee residue on the desk. Yuck!"
       objectReference: {fileID: 0}
     - target: {fileID: 2415956041419779794, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Sprite
@@ -8371,7 +8380,8 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "A picture of a man holding a game cartridge. : \u201CMetroid\u201D.
-            Huh, sounds fun!"
+            Hey, that\u2019s the game I was talking to dad about! : ...Maybe he does
+            notice my interests? "
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1397392598
@@ -8710,9 +8720,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: "A family of two. : ... : Wait a minute\u2026 : That\u2019s
-            me! What am I doing in this painting? : And who is the man next to me?
-            : ... : ...What is this place?"
+          m_StringArgument: 'A picture of me and dad. : God, how old was I here?'
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!224 &1540523945 stripped
@@ -10353,8 +10361,9 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: "There\u2019s a picture of an exploded factory. : Ugh\u2026
-            this board is giving me the creeps."
+          m_StringArgument: "There\u2019s a picture of an exploded power plant. :
+            Is this\u2026? The one in Chernobyl? : Dad\u2026why would you have a
+            picture of this?\u201D"
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1727951259
@@ -11687,6 +11696,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 6842174}
+    - target: {fileID: 1331633806293584159, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
+      value: "It\u2019s an inkwell. Ugh, it\u2019s so old fashioned."
+      objectReference: {fileID: 0}
     - target: {fileID: 2551333561192048322, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
