@@ -5,7 +5,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 namespace Inventory
 {
-    public class ItemSlots : MonoBehaviour, IPointerClickHandler, IDropHandler
+    public class ItemSlots : MonoBehaviour, IPointerClickHandler, IDropHandler,  IPointerEnterHandler, IPointerExitHandler
     {
         //Data
         public ItemBase HeldItem { get; private set; }
@@ -14,11 +14,14 @@ namespace Inventory
 
         private GameObject currentItem = null;
         
-        private InventoryManager inventoryManager;
+        private InventoryManager inventoryManager; 
+
+        Image image;
         
         public void Start()
         {
-            inventoryManager = GameObject.Find("InventoryCanvas").GetComponent<InventoryManager>(); 
+            inventoryManager = GameObject.Find("InventoryCanvas").GetComponent<InventoryManager>();  
+            image = GetComponent<Image>();
         }
         
         public void AddItem(ItemBase item)
@@ -61,6 +64,7 @@ namespace Inventory
         }
         public void OnDrop(PointerEventData eventData)
         {
+            image.color = Color.white;
             if (HeldItem == null || eventData.pointerDrag == null)
             {
                 return;
@@ -69,6 +73,7 @@ namespace Inventory
 
             if (eventData.pointerDrag.TryGetComponent(out Item draggedItem))
             {
+           
                 if (draggedItem.OriginSlot == this) return;
 
                 if (HeldItem.TryCombine(draggedItem.ItemData, out ItemBase output) ||
@@ -77,6 +82,38 @@ namespace Inventory
                     draggedItem.OriginSlot.ClearSlot();
                     AddItem(output);
                 }
+            }
+        }
+        public void OnPointerEnter(PointerEventData eventData)
+        {
+            if (eventData.pointerDrag == null)
+            {
+                return;
+            }
+
+            if (HeldItem && eventData.pointerDrag.TryGetComponent(out Item draggedItem))
+            {
+
+                if (draggedItem.OriginSlot == this) return;
+
+                if (HeldItem.TryCombine(draggedItem.ItemData, out ItemBase output) ||
+                    draggedItem.ItemData.TryCombine(HeldItem, out output))
+                {
+                    image.color = Color.green;
+                }
+            } 
+            else
+            {
+                Debug.Log("Entering slot");
+                image.color = Color.red;
+            }
+        }
+
+        public void OnPointerExit(PointerEventData eventData)
+        {
+            if (eventData.pointerDrag != null)
+            {
+                image.color = Color.white;
             }
         }
 
