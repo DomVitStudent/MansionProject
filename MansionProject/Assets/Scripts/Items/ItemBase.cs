@@ -22,7 +22,7 @@ public class ItemBase : ScriptableObject
     public ItemBase ItemOutput;
 
     [SerializeField]
-    public string outputMessage;
+    public string outputMessage; //gör så detta meddelande kommer up vid kombination
 
     public bool TryCombine(ItemBase otherItem, out ItemBase result)
     {
