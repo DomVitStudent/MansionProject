@@ -1174,7 +1174,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5673199725656346599, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5898696805339278401, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_LocalScale.x
@@ -4260,6 +4260,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 778072210}
   m_CullTransparentMesh: 1
+--- !u!114 &784210652 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6737484578618778207, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+  m_PrefabInstance: {fileID: 6961759574952142727}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &908120091
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8153,6 +8164,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &1288496321 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5943739000186969270, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+  m_PrefabInstance: {fileID: 1948633530}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1288496323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1288496321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3820deb1fd2b80642af0228362887e09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
+  targetScene: 0
+  fadeImage: {fileID: 784210652}
+  canvasGroup: {fileID: 6961759574952142729}
 --- !u!114 &1293206281 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3689580490566459141, guid: e8c56358d4674064a9eb796f1dd645b0, type: 3}
@@ -11760,9 +11791,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 542743703285662215, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1288496323}
+    - target: {fileID: 542743703285662215, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ChangeScene
+      objectReference: {fileID: 0}
+    - target: {fileID: 542743703285662215, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SceneChanger, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 1090408250733204867, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Name
       value: ---PauseMenu UI---
+      objectReference: {fileID: 0}
+    - target: {fileID: 5943739000186969270, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_Name
+      value: MainMenuButton
       objectReference: {fileID: 0}
     - target: {fileID: 7438760176583044638, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Enabled
@@ -11771,6 +11818,10 @@ PrefabInstance:
     - target: {fileID: 7438760176583044638, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_SortingOrder
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 7827952274812257129, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_text
+      value: Main Menu
       objectReference: {fileID: 0}
     - target: {fileID: 8307842956356643138, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Pivot.x
@@ -11852,7 +11903,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4032892825049360162, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
     m_RemovedGameObjects:
     - {fileID: 3998817738391420591, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
     - {fileID: 2007808500435425898, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
@@ -11867,6 +11919,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1090408250733204867, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1948633533}
+    - targetCorrespondingSourceObject: {fileID: 5943739000186969270, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1288496323}
   m_SourcePrefab: {fileID: 100100000, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
 --- !u!1 &1948633531 stripped
 GameObject:
@@ -12979,6 +13034,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3820deb1fd2b80642af0228362887e09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
+--- !u!225 &6961759574952142729 stripped
+CanvasGroup:
+  m_CorrespondingSourceObject: {fileID: 8493842024685389433, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+  m_PrefabInstance: {fileID: 6961759574952142727}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8103924454517930002
 PrefabInstance:
   m_ObjectHideFlags: 0

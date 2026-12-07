@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public enum Scenes
 {
-    MainMenuScene,
+    MainMenu,
     Level1Scene, 
     Level2Scene,
 }
