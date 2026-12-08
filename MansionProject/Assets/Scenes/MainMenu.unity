@@ -232,6 +232,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+--- !u!114 &619743956 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4032892825049360162, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+  m_PrefabInstance: {fileID: 1956456791213458824}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d40945634ef7cf4db72ac73cf136696, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &973076723
 GameObject:
   m_ObjectHideFlags: 0
@@ -398,7 +409,7 @@ PrefabInstance:
     - target: {fileID: 542743703285662215, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1591265304}
+      objectReference: {fileID: 619743956}
     - target: {fileID: 1090408250733204867, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_Name
       value: ---MainMenu UI---

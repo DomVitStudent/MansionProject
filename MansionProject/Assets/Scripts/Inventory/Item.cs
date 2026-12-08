@@ -22,7 +22,7 @@ public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHand
     }
     public void OnDrag(PointerEventData eventData)
     {
-        Debug.Log("OnDrag");
+      
         transform.position = Input.mousePosition;
     }
 
@@ -39,7 +39,7 @@ public class Item : MonoBehaviour, IBeginDragHandler, IEndDragHandler, IDragHand
 
     public void OnEndDrag(PointerEventData eventData)
     {
-        Debug.Log("OnEndDrag");
+  
         transform.SetParent(initalTransform);
 
 

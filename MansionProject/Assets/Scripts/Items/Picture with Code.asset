@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
   itemName: Picture with Code
   itemDescription: "A picture of a duck with the code \u201C5287\u201D on the back"
-  itemIcon: {fileID: -6226860758721645495, guid: ab35db6ec5c54ae449e1ead471174c3f, type: 3}
+  itemIcon: {fileID: -684538702247401399, guid: 1c950dd8577bbc44da653c4dfa3f7b39, type: 3}
   combinationItem: {fileID: 0}
   ItemOutput: {fileID: 0}
   outputMessage: 

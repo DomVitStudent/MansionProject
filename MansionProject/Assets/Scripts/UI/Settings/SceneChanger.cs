@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public enum Scenes
 {
-    MainMenuScene,
+    MainMenu,
     Level1Scene, 
     Level2Scene,
 }
@@ -43,7 +43,7 @@ public class SceneChanger : MonoBehaviour
         float timeElapsed = 0;
             while (timeElapsed < duration)
         { 
-            timeElapsed += Time.deltaTime;
+            timeElapsed += Time.unscaledDeltaTime;
             float fadePercentage = timeElapsed/duration; 
             fadePercentage = Mathf.Clamp01(fadePercentage); 
             canvasGroup.alpha = Mathf.Lerp(strAlpha, endAlpha, fadePercentage);
