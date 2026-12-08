@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
+using Random = UnityEngine.Random;
 using UnityEngine.UI;
 
 public class Dialogue : MonoBehaviour
@@ -21,13 +22,16 @@ public class Dialogue : MonoBehaviour
 
 
     [Header("Typewriter effect")]
+
+    private AudioSource audioSource;
     [SerializeField] private float charactersPerSecond = 20f;
     private Coroutine _typingCoroutine; 
 
     [SerializeField] private TextMeshProUGUI TextBox;
     private void Start()
     {
-        Interactable.OnStart += StartDialogue;
+        Interactable.OnStart += StartDialogue; 
+        audioSource = GetComponent<AudioSource>();
         gameObject.SetActive(false);
     }
 
@@ -94,6 +98,8 @@ public class Dialogue : MonoBehaviour
 
         for (int i = 0; i < totalCharacters; i++)
         {
+            audioSource.pitch = Random.Range(0.9f, 1.1f);
+            audioSource.Play();
             TextBox.maxVisibleCharacters = i + 1;
             yield return new WaitForSeconds(delay);
         }
