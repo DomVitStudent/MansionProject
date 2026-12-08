@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6767439121270090297}
   - component: {fileID: 7097087223320665760}
   - component: {fileID: 6247087762679186758}
+  - component: {fileID: -2539735360354599473}
   m_Layer: 0
   m_Name: CloseButton
   m_TagString: Untagged
@@ -103,9 +104,9 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 0.10943389, g: 0.10943389, b: 0.10943389, a: 0.654902}
     m_ColorMultiplier: 1
-    m_FadeDuration: 0.1
+    m_FadeDuration: 0
   m_SpriteState:
     m_HighlightedSprite: {fileID: 0}
     m_PressedSprite: {fileID: 0}
@@ -147,6 +148,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChangeCursor
   modeOfCursor: 1
+--- !u!114 &-2539735360354599473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5474400601968587414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fe43dcc0b4154443b334d567fba7b33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  button: {fileID: 7097087223320665760}
 --- !u!1 &5669181938141016673
 GameObject:
   m_ObjectHideFlags: 0

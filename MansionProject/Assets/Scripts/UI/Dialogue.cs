@@ -10,9 +10,11 @@ using UnityEngine.UI;
 
 public class Dialogue : MonoBehaviour
 {
-    public static Dialogue instance { get; private set; }
+    public static Dialogue instance { get; private set; } 
 
-    [Header("Dialogue settings")]  
+    [Header("Dialogue settings")]   
+
+    public static bool IsActive { get; private set; }
     private List<string> dialogueList;
     private int currentIndex = 0;
 
@@ -37,9 +39,10 @@ public class Dialogue : MonoBehaviour
 
     public void StartDialogue(List<string> dialogue)
     {
- 
+        IsActive = true;
         gameObject.SetActive(true);
-        OnDialogueStart.Invoke();
+    
+        OnDialogueStart?.Invoke();
         dialogueList = dialogue;
         ShowText(dialogueList[currentIndex]);
     }
@@ -54,7 +57,9 @@ public class Dialogue : MonoBehaviour
         } 
         else
         {
-            currentIndex = 0;  
+            currentIndex = 0;
+
+            IsActive = false;
             OnDialogueEnd.Invoke();
             gameObject.SetActive(false);
         }
