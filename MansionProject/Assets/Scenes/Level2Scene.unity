@@ -3478,11 +3478,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71d5b11561a239e44bdb5829967a27c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  radioKnob: {fileID: 2078402825}
+  knobRotations:
+  - {x: 0, y: 0, z: 80.131}
+  - {x: 0, y: 0, z: 44.044}
+  - {x: 0, y: 0, z: 11.35}
+  - {x: 0, y: 0, z: -30.151}
+  - {x: 0, y: 0, z: -67.547}
+  - {x: 0, y: 0, z: -107.797}
   radioChannels:
   - {fileID: 8300000, guid: 068f106801ef1a44785545c95a6ba8cb, type: 3}
   - {fileID: 8300000, guid: 7f16333ff28b4a544b1331a611471d78, type: 3}
   - {fileID: 8300000, guid: 2f74f1b6d4160e04181c8bccfc2adb1d, type: 3}
   - {fileID: 8300000, guid: b24544479f6553149a8f241a1bdc07af, type: 3}
+  - {fileID: 0}
   - {fileID: 0}
 --- !u!82 &534696742
 AudioSource:
@@ -3919,7 +3928,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8295869967741469221, guid: 409af4d195cfc8341977676357338427, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 409af4d195cfc8341977676357338427, type: 3}
@@ -9785,7 +9795,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8295869967741469221, guid: 409af4d195cfc8341977676357338427, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 409af4d195cfc8341977676357338427, type: 3}

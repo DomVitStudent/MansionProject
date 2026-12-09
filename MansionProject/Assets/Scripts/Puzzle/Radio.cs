@@ -1,8 +1,13 @@
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class Radio : MonoBehaviour
 {
     private AudioSource audioSource;
+
+    [SerializeField] private GameObject radioKnob;
+
+    [SerializeField] private Vector3[] knobRotations;
     [SerializeField] private AudioClip[] radioChannels;  
     private int currentIndex = 0;
     private void Start()
@@ -15,6 +20,8 @@ public class Radio : MonoBehaviour
     {
         currentIndex = (currentIndex + 1) % radioChannels.Length;
 
+        radioKnob.transform.localEulerAngles = knobRotations[currentIndex];
+        
         PlayRadio();
 
     } 
