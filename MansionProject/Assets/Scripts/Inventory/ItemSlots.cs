@@ -100,11 +100,14 @@ namespace Inventory
                     draggedItem.ItemData.TryCombine(HeldItem, out output))
                 {
                     image.color = Color.green;
+                } 
+                else
+                {
+                    image.color = Color.red;
                 }
             } 
             else
             {
-                Debug.Log("Entering slot");
                 image.color = Color.red;
             }
         }

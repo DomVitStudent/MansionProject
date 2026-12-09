@@ -1616,6 +1616,8 @@ MonoBehaviour:
   - {fileID: 2044970940445730237}
   - {fileID: 3039836658101476091}
   - {fileID: 7045466306522776992}
+  startingItems:
+  - {fileID: 11400000, guid: 713a7d156f3ebb540a512f8c5c65947a, type: 2}
   itemDescriptionImage: {fileID: 110079281311378423}
   itemDescriptionName: {fileID: 7530308325963052093}
   itemDescriptionText: {fileID: 9068207892475520574}

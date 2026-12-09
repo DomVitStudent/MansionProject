@@ -11,7 +11,8 @@ namespace Inventory
     {
         public ItemSlots[] itemSlots;
 
-      
+        [SerializeField] private ItemBase[] startingItems;
+        private static bool givenStartingItems = false;
 
         [SerializeField] public static List<ItemBase> ownedItems = new List<ItemBase>();
 
@@ -20,11 +21,16 @@ namespace Inventory
         public TMP_Text itemDescriptionText;
 
         private void Start()
-        { 
-            foreach (ItemBase item in ownedItems)
+        {  
+            if (!givenStartingItems)
             {
-                AddItem(item);
+                foreach (ItemBase item in startingItems)
+                {
+                    AddItem(item);
+                }
+                givenStartingItems = true;
             }
+           
      
         }
 
