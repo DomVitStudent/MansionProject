@@ -284,7 +284,7 @@ SpriteRenderer:
   m_Size: {x: 2.671875, y: 0.90625}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &626378385
 Transform:
@@ -511,7 +511,7 @@ SpriteRenderer:
   m_Size: {x: 0.953125, y: 0.859375}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &1390153412
 Transform:
@@ -1266,7 +1266,7 @@ SpriteRenderer:
   m_Size: {x: 1.796875, y: 0.96875}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!4 &2019472355
 Transform:
