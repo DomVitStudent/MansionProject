@@ -68,7 +68,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3169798932818741779, guid: ee1696c05beafb440a458afc6ce25618, type: 3}
+  m_Sprite: {fileID: 4998413547071490186, guid: 4a776dd93af33a648a203b7af5cfb4ac, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -90,9 +90,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 401acb387e5acc04ea374202943fe9b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemSlots
-  heldItem: {fileID: 0}
   itemPrefab: {fileID: 5550648584144603939, guid: 691283fea5a6e4949947cb8badfd1425, type: 3}
-  selectedShader: {fileID: 6436829304480850335}
   isSelected: 0
 --- !u!114 &2236101781787919826
 MonoBehaviour:
