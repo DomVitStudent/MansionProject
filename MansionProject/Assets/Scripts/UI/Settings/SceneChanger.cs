@@ -5,7 +5,8 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public enum Scenes
 {
-    MainMenu,
+    MainMenu, 
+    StartCutscene,
     Level1Scene, 
     Level2Scene,
 }
@@ -28,8 +29,11 @@ public class SceneChanger : MonoBehaviour
         StartCoroutine( StartSceneChangeTransition());
     }
     private IEnumerator StartSceneChangeTransition()
-    { 
-        yield return StartCoroutine(BlackFade(0, 1, 3, 0));
+    {  
+        if (fadeImage != null)
+        {
+            yield return StartCoroutine(BlackFade(0, 1, 3, 0));
+        }
         SceneManager.LoadScene(targetScene.ToString());
     } 
 
