@@ -10,9 +10,10 @@ using UnityEngine.UI;
 
 public class Dialogue : MonoBehaviour
 {
-    public static Dialogue instance { get; private set; } 
+    public static Dialogue instance { get; private set; }
 
-    [Header("Dialogue settings")]   
+    [Header("Dialogue settings")]
+    [SerializeField] private GameObject dialogueHolder;
 
     public static bool IsActive { get; private set; }
     private List<string> dialogueList;
@@ -34,20 +35,20 @@ public class Dialogue : MonoBehaviour
     {
         Interactable.OnStart += StartDialogue; 
         audioSource = GetComponent<AudioSource>();
-        gameObject.SetActive(false);
+        dialogueHolder.SetActive(false);
     }
 
     public void StartDialogue(List<string> dialogue)
     {
         IsActive = true;
-        gameObject.SetActive(true);
+        dialogueHolder.SetActive(true);
     
         OnDialogueStart?.Invoke();
         dialogueList = dialogue;
         ShowText(dialogueList[currentIndex]);
     }
 
-    private void NextDialogue()
+    public void NextDialogue()
     { 
         if (currentIndex < dialogueList.Count -1)
         {
@@ -60,13 +61,14 @@ public class Dialogue : MonoBehaviour
             currentIndex = 0;
 
             IsActive = false;
-            OnDialogueEnd.Invoke();
-            gameObject.SetActive(false);
+            OnDialogueEnd?.Invoke();
+            dialogueHolder.SetActive(false);
         }
        
     }
     public void InteractDialogue(string Text )
     {
+        Debug.Log("Starting dialog");
         List<string> dialouge = Text.Split(" : ").ToList(); 
         StartDialogue(dialouge);
     }
@@ -116,7 +118,7 @@ public class Dialogue : MonoBehaviour
   
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) ||  Input.GetKeyDown(KeyCode.Mouse0))
+        if (Input.GetKeyDown(KeyCode.E) && IsActive ||  Input.GetKeyDown(KeyCode.Mouse0) && IsActive)
         { 
             if (_typingCoroutine != null)
             {
