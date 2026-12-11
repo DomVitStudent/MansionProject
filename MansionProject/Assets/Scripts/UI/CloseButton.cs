@@ -38,11 +38,11 @@ public class CloseButton : MonoBehaviour
         button.interactable =true; 
 
     } 
-    /*
+    
     private void OnDestroy()
     {
         Dialogue.OnDialogueStart -= DisableButton;
-        Dialogue.OnDialogueEnd -= DisableButton;
+        Dialogue.OnDialogueEnd -= EnableButton;
     } 
-    */
+    
 }

@@ -15,7 +15,7 @@ public class Dialogue : MonoBehaviour
     [Header("Dialogue settings")]
     [SerializeField] private GameObject dialogueHolder;
 
-    public static bool IsActive { get; private set; }
+    public static bool IsActive { get; private set; } //kanske subscribe funktion att stänga av och på med våra events
     private List<string> dialogueList;
     private int currentIndex = 0;
     [SerializeField] private bool isCutscene = false;
@@ -32,9 +32,14 @@ public class Dialogue : MonoBehaviour
     private Coroutine _typingCoroutine; 
 
     [SerializeField] private TextMeshProUGUI TextBox;
+
+    private void Awake()
+    {
+        instance = this;
+    }
     private void Start()
     {
-        Interactable.OnStart += StartDialogue; 
+        Interactable.OnStart += StartDialogue;
         audioSource = GetComponent<AudioSource>();
         dialogueHolder.SetActive(false);
     }
@@ -66,6 +71,18 @@ public class Dialogue : MonoBehaviour
             dialogueHolder.SetActive(false);
         }
        
+    }
+    public void ClearDialogue()
+    {
+        if (_typingCoroutine != null)
+        {
+            StopCoroutine(_typingCoroutine);
+            _typingCoroutine = null;
+        }
+        currentIndex = 0;
+        IsActive = false;
+        dialogueList.Clear();
+        OnDialogueEnd?.Invoke();
     }
     public void InteractDialogue(string Text )
     {
@@ -131,5 +148,10 @@ public class Dialogue : MonoBehaviour
             }
     
         }
+    }
+    private void OnDestroy()
+    {
+        ClearDialogue();
+        Interactable.OnStart -= StartDialogue;
     }
 }

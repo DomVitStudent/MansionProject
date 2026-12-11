@@ -314,7 +314,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: "The key lies under the duck\u2026 : There we go!"
+          m_StringArgument: There we go!
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 1975901655}
@@ -7683,7 +7683,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1331633806293584159, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
-      value: "The key lies under the duck\u2026 : There we go!"
+      value: "The key lies under the duck\u2026"
       objectReference: {fileID: 0}
     - target: {fileID: 1331633806293584159, guid: d06edbf2d8dd78c48a287384fd6e1794, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
