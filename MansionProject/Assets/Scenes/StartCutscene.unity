@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1059543848964931188, guid: e34e0f71574c0ef49a7b3443d969e62b, type: 3}
+      propertyPath: isCutscene
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1177312743217185063, guid: e34e0f71574c0ef49a7b3443d969e62b, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -252,6 +256,8 @@ MonoBehaviour:
     - {fileID: 11400000, guid: c52e5ec31d877a04ca12a6b0b922a604, type: 2}
     - {fileID: 11400000, guid: 1fefdb354d910c14ebcb633c0f5c5d15, type: 2}
     - {fileID: 11400000, guid: 9d6cc913e4fc9f6469cdea85bd634d52, type: 2}
+    - {fileID: 11400000, guid: 0fd5b482a29ca7c4d8db6ac114284129, type: 2}
+    - {fileID: 11400000, guid: 4582843fb8fd1d34498422173d795760, type: 2}
     m_Events:
     - m_PersistentCalls:
         m_Calls:
@@ -300,6 +306,38 @@ MonoBehaviour:
             m_StringArgument: "Daaaad, let me in! It\u2019s freezing out here! :
               \u2026 : What\u2019s taking him so long? : Daaaa- : Whuh- ow! : What
               is\u2026 happening? : \u2026Dad? \u2026Help\u2026 "
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 110997586}
+          m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
+          m_MethodName: InteractDialogue
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: "\u2026Mhmghhm\u2026 : \u2026Dad\u2026? : Whuh! What
+              happened?! Where am I?! : What the\u2026? : Is this\u2026 dad\u2019s
+              bedroom? : I\u2019ve never been allowed in here before\u2026  "
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 110997586}
+          m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
+          m_MethodName: InteractDialogue
+          m_Mode: 5
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: "\u2026 HEEEEEEEY! : DAAAAAD, LET ME OUT! THIS ISN\u2019T
+              FUNNY! : Sigh\u2026 : It\u2019s no use. I better get out on my own
+              if I ever wanna get answers. "
             m_BoolArgument: 0
           m_CallState: 2
 --- !u!1 &246595204

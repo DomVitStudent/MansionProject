@@ -18,6 +18,7 @@ public class Dialogue : MonoBehaviour
     public static bool IsActive { get; private set; }
     private List<string> dialogueList;
     private int currentIndex = 0;
+    [SerializeField] private bool isCutscene = false;
 
 
     public static Action OnDialogueStart;
@@ -118,7 +119,7 @@ public class Dialogue : MonoBehaviour
   
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && IsActive ||  Input.GetKeyDown(KeyCode.Mouse0) && IsActive)
+        if (Input.GetKeyDown(KeyCode.E) && IsActive && !isCutscene ||  Input.GetKeyDown(KeyCode.Mouse0) && IsActive && !isCutscene)
         { 
             if (_typingCoroutine != null)
             {
