@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Mushroom
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
   itemName: Mushroom
-  itemDescription: 
+  itemDescription: "The mushrooms dad asked me to pick up. They\u2019re my cat\u2019s
+    favorite food."
   itemIcon: {fileID: -6539581771603758508, guid: c62e3a959a3a71948abb41f06688d1ac, type: 3}
   combinationItem: {fileID: 0}
   ItemOutput: {fileID: 0}

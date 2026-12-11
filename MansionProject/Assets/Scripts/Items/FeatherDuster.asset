@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: FeatherDuster
   m_EditorClassIdentifier: Assembly-CSharp::ItemBase
   itemName: Feather Duster
-  itemDescription: 
-  itemIcon: {fileID: 0}
+  itemDescription: "A feather duster. I\u2019ve never been too keen on cleaning\u2026\r\n"
+  itemIcon: {fileID: 5961833876316594735, guid: 4a42074e895e0884ebb9ea2735494fdd, type: 3}
   combinationItem: {fileID: 0}
   ItemOutput: {fileID: 0}
   outputMessage: 
