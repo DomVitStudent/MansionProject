@@ -4021,7 +4021,7 @@ PrefabInstance:
     - target: {fileID: 2415956041419779794, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -2451316087462664593, guid: 9c7eef101bb4049478bbbebc0b38809d, type: 3}
+      objectReference: {fileID: -1899311453463645406, guid: 0547610e6765c1c46b3679de0192dafe, type: 3}
     - target: {fileID: 3092337800134249833, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.42017

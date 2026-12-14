@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0af51c6880552743a13a4f5a72c2920, type: 3}
+  m_Name: Mushroom Forest
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationData
+  lines:
+  - dialogueText: There. That should be enough for a few weeks.
+    portrait: {fileID: 0}
+  - dialogueText: "\u2026I can\u2019t help but feel weird about dad sending me out
+      here today."
+    portrait: {fileID: 0}
+  - dialogueText: "I mean, Kartoplyas food won\u2019t run out for another two weeks.
+      Why do I need to pick the mushrooms now?"
+    portrait: {fileID: 0}
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+  - dialogueText: "I better not think about it too much, or else I\u2019ll get a
+      headache."
+    portrait: {fileID: 0}
+  - dialogueText: "It\u2019s starting to get chilly\u2026 I should head back."
+    portrait: {fileID: 0}

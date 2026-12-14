@@ -8,28 +8,27 @@ using UnityEngine;
 using Random = UnityEngine.Random;
 using UnityEngine.UI;
 
+
 public class Dialogue : MonoBehaviour
 {
     public static Dialogue instance { get; private set; }
 
     [Header("Dialogue settings")]
     [SerializeField] private GameObject dialogueHolder;
+    [SerializeField] private Image portraitImage; 
 
-    public static bool IsActive { get; private set; } //kanske subscribe funktion att stänga av och på med våra events
-    private List<string> dialogueList;
+    public static bool IsActive { get; private set; }
+    private DialogueLine[] currentLines;
     private int currentIndex = 0;
     [SerializeField] private bool isCutscene = false;
-
 
     public static Action OnDialogueStart;
     public static Action OnDialogueEnd;
 
-
     [Header("Typewriter effect")]
-
     private AudioSource audioSource;
     [SerializeField] private float charactersPerSecond = 20f;
-    private Coroutine _typingCoroutine; 
+    private Coroutine _typingCoroutine;
 
     [SerializeField] private TextMeshProUGUI TextBox;
 
@@ -37,37 +36,42 @@ public class Dialogue : MonoBehaviour
     {
         instance = this;
     }
+
     private void Start()
     {
+        // Note: Make sure Interactable.OnStart also passes ConversationData!
         Interactable.OnStart += StartDialogue;
         audioSource = GetComponent<AudioSource>();
         dialogueHolder.SetActive(false);
     }
 
-    public void StartDialogue(List<string> dialogue)
+    // Updated to accept ConversationData
+    public void StartDialogue(ConversationData conversation)
     {
+        if (conversation == null || conversation.lines.Length == 0) return;
+
         IsActive = true;
+        currentIndex = 0;
         dialogueHolder.SetActive(true);
-    
+
         OnDialogueStart?.Invoke();
-        dialogueList = dialogue;
-        ShowText(dialogueList[currentIndex]);
+        currentLines = conversation.lines;
+        ShowLine(currentLines[currentIndex]);
     }
 
     public void NextDialogue()
-    { 
-        if (currentIndex < dialogueList.Count -1)
+    {
+        if (currentIndex < currentLines.Length - 1)
         {
             currentIndex++;
-            ShowText(dialogueList[currentIndex]); 
-         
-        } 
+            ShowLine(currentLines[currentIndex]);
+        }
         else
         {
             StartCoroutine(EndDialogueRoutine());
         }
-       
     }
+
     private IEnumerator EndDialogueRoutine()
     {
         currentIndex = 0;
@@ -78,6 +82,7 @@ public class Dialogue : MonoBehaviour
 
         OnDialogueEnd?.Invoke();
     }
+
     public void ClearDialogue()
     {
         if (_typingCoroutine != null)
@@ -87,29 +92,36 @@ public class Dialogue : MonoBehaviour
         }
         currentIndex = 0;
         IsActive = false;
-        dialogueList?.Clear();
+        currentLines = null;
         OnDialogueEnd?.Invoke();
     }
-    public void InteractDialogue(string Text )
+
+    private void ShowLine(DialogueLine line)
     {
-        Debug.Log("Starting dialog");
-        List<string> dialouge = Text.Split(" : ").ToList(); 
-        StartDialogue(dialouge);
-    }
-    private void ShowText(string text) //typewriter effect: https://blog.febucci.com/2026/05/how-to-make-a-typewriter-effect-in-unity-with-textmeshpro/
-    { 
-    
         if (_typingCoroutine != null)
             StopCoroutine(_typingCoroutine);
 
+        if (portraitImage != null)
+        {
+            if (line.portrait != null)
+            {
+                portraitImage.sprite = line.portrait;
+                portraitImage.gameObject.SetActive(true);
+            }
+            else
+            {
+                portraitImage.gameObject.SetActive(false);
+            }
+        }
 
-        TextBox.text = text;
+        // Update Text
+        TextBox.text = line.dialogueText;
         TextBox.maxVisibleCharacters = 0;
-
-        TextBox.ForceMeshUpdate(); 
+        TextBox.ForceMeshUpdate();
 
         _typingCoroutine = StartCoroutine(TypeText());
     }
+
     public void SkipDialogue()
     {
         if (_typingCoroutine != null)
@@ -119,7 +131,6 @@ public class Dialogue : MonoBehaviour
         }
 
         TextBox.maxVisibleCharacters = TextBox.textInfo.characterCount;
-
     }
 
     private IEnumerator TypeText()
@@ -135,26 +146,25 @@ public class Dialogue : MonoBehaviour
             yield return new WaitForSeconds(delay);
         }
 
-        // Ensure everything is visible at the end
         TextBox.maxVisibleCharacters = totalCharacters;
         _typingCoroutine = null;
     }
-  
+
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E) && IsActive && !isCutscene ||  Input.GetKeyDown(KeyCode.Mouse0) && IsActive && !isCutscene)
-        { 
+        if ((Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Mouse0)) && IsActive && !isCutscene)
+        {
             if (_typingCoroutine != null)
             {
                 SkipDialogue();
-            } 
+            }
             else
             {
                 NextDialogue();
             }
-    
         }
     }
+
     private void OnDestroy()
     {
         ClearDialogue();

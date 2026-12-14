@@ -264,11 +264,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 110997586}
           m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-          m_MethodName: InteractDialogue
-          m_Mode: 5
+          m_MethodName: StartDialogue
+          m_Mode: 2
           m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgument: {fileID: 11400000, guid: b4563c4f4afbbbb4c8b522ae8009cbcd, type: 2}
+            m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: "There. That should be enough for a few weeks. : \u2026I
@@ -297,11 +297,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 110997586}
           m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-          m_MethodName: InteractDialogue
-          m_Mode: 5
+          m_MethodName: StartDialogue
+          m_Mode: 2
           m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgument: {fileID: 11400000, guid: 2801f67531e4f3440816ec63bf2b1851, type: 2}
+            m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: "Daaaad, let me in! It\u2019s freezing out here! :
@@ -313,11 +313,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 110997586}
           m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-          m_MethodName: InteractDialogue
-          m_Mode: 5
+          m_MethodName: StartDialogue
+          m_Mode: 2
           m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgument: {fileID: 11400000, guid: d47b524da8ad6a744bd21680993d39ba, type: 2}
+            m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: "\u2026Mhmghhm\u2026 : \u2026Dad\u2026? : Whuh! What
@@ -329,11 +329,11 @@ MonoBehaviour:
         m_Calls:
         - m_Target: {fileID: 110997586}
           m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-          m_MethodName: InteractDialogue
-          m_Mode: 5
+          m_MethodName: StartDialogue
+          m_Mode: 2
           m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_ObjectArgument: {fileID: 11400000, guid: df2b764f3673b8d42ba7cc4c9741bdd1, type: 2}
+            m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: "\u2026 HEEEEEEEY! : DAAAAAD, LET ME OUT! THIS ISN\u2019T

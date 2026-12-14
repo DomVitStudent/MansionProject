@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0af51c6880552743a13a4f5a72c2920, type: 3}
+  m_Name: Game Developer
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationData
+  lines:
+  - dialogueText: A picture of a man holding a game cartridge.
+    portrait: {fileID: 0}
+  - dialogueText: "\u201CMetroid\u201D. Hey, that\u2019s the game I was talking to
+      dad about!"
+    portrait: {fileID: 0}
+  - dialogueText: ...Maybe he does notice my interests?
+    portrait: {fileID: 0}
