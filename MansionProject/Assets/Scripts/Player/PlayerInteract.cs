@@ -18,9 +18,16 @@ public class PlayerInteract : MonoBehaviour
         PanelView.OnPanelOpen += DisableInteraction;
         PanelView.OnPanelClose += EnableInteraction;
     }
+    private void OnDisable()
+    {
+        Dialogue.OnDialogueStart -= DisableInteraction;
+        Dialogue.OnDialogueEnd -= EnableInteraction;
+        PanelView.OnPanelOpen -= DisableInteraction;
+        PanelView.OnPanelClose -= EnableInteraction;
+    }
     private void Update()
     {
-        if (Input.GetKeyDown(InteractKey) && currentTarget != null && interactLocks == 0)
+        if (Input.GetKeyDown(InteractKey) && currentTarget != null && interactLocks <= 0) //dialogen fast i en loop om vi trycker på e under dialog
         {
             currentTarget.Interact();
         }
@@ -50,5 +57,5 @@ public class PlayerInteract : MonoBehaviour
     }
 
 
-    public void EnableInteraction() => interactLocks--;
+    public void EnableInteraction() => interactLocks--; 
 }

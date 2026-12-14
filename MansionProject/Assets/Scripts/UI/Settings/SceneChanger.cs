@@ -8,7 +8,9 @@ public enum Scenes
     MainMenu, 
     StartCutscene,
     Level1Scene, 
-    Level2Scene,
+    Level2Scene, 
+    Level3Scene,
+    EndingCutscene
 }
 public class SceneChanger : MonoBehaviour
 {

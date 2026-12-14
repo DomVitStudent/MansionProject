@@ -64,13 +64,19 @@ public class Dialogue : MonoBehaviour
         } 
         else
         {
-            currentIndex = 0;
-
-            IsActive = false;
-            OnDialogueEnd?.Invoke();
-            dialogueHolder.SetActive(false);
+            StartCoroutine(EndDialogueRoutine());
         }
        
+    }
+    private IEnumerator EndDialogueRoutine()
+    {
+        currentIndex = 0;
+        IsActive = false;
+        dialogueHolder.SetActive(false);
+
+        yield return null;
+
+        OnDialogueEnd?.Invoke();
     }
     public void ClearDialogue()
     {
@@ -81,7 +87,7 @@ public class Dialogue : MonoBehaviour
         }
         currentIndex = 0;
         IsActive = false;
-        dialogueList.Clear();
+        dialogueList?.Clear();
         OnDialogueEnd?.Invoke();
     }
     public void InteractDialogue(string Text )

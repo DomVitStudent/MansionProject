@@ -20,7 +20,7 @@ public class Interactable : MonoBehaviour //gjord av edward
 
     public void Interact()
     {
-        if (interactDialogue != null && interactDialogue.Count > 0)
+        if (interactDialogue != null && interactDialogue.Count > 0 ) //bug restart dialogue om vi trycker på E, dialog slutar aldrig
         { 
             if (!interacted)
             {
