@@ -8,10 +8,10 @@ public class PanelView : MonoBehaviour
     private void OnEnable()
     {
   
-        OnPanelOpen.Invoke();
+        OnPanelOpen?.Invoke();
     }
     private void OnDisable()
     {
-        OnPanelClose.Invoke();
+        OnPanelClose?.Invoke();
     }
 }
