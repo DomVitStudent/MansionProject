@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Mirror Updated
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
-  - dialogueText: "Dad\u2019s bed. It\u2019s surprisingly comfy."
+  - dialogueText: I can make out the words now!
     portrait: {fileID: 0}
-  - dialogueText: 
+  - dialogueText: "\u201CThe key lies under the duck.\u201D"
+    portrait: {fileID: 0}
+  - dialogueText: ...What the hell is that supposed to mean?
     portrait: {fileID: 0}

@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: Mirror
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
-  - dialogueText: "Dad\u2019s bed. It\u2019s surprisingly comfy."
+  - dialogueText: "It\u2019s me."
+    portrait: {fileID: 0}
+  - dialogueText: ...I wonder if other girls my age wear this?
     portrait: {fileID: 0}
