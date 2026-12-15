@@ -29,15 +29,6 @@ TextureImporter:
   - first:
       213: 6853765264705820554
     second: UI_tut_interact_2_8
-  - first:
-      213: 8596743134361128492
-    second: UI_tut_interact_2_9
-  - first:
-      213: 5465190292069404680
-    second: UI_tut_interact_2_10
-  - first:
-      213: 6655519877560645970
-    second: UI_tut_interact_2_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -136,10 +127,10 @@ TextureImporter:
       name: UI_tut_interact_2_0
       rect:
         serializedVersion: 2
-        x: 300
-        y: 207
-        width: 31
-        height: 103
+        x: 7
+        y: 1
+        width: 488
+        height: 497
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -158,10 +149,10 @@ TextureImporter:
       name: UI_tut_interact_2_1
       rect:
         serializedVersion: 2
-        x: 338
-        y: 211
-        width: 75
-        height: 89
+        x: 529
+        y: 215
+        width: 30
+        height: 119
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -180,10 +171,10 @@ TextureImporter:
       name: UI_tut_interact_2_2
       rect:
         serializedVersion: 2
-        x: 409
-        y: 202
-        width: 83
-        height: 98
+        x: 564
+        y: 214
+        width: 97
+        height: 123
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -202,10 +193,10 @@ TextureImporter:
       name: UI_tut_interact_2_3
       rect:
         serializedVersion: 2
-        x: 487
-        y: 210
-        width: 70
-        height: 98
+        x: 660
+        y: 215
+        width: 92
+        height: 121
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -224,10 +215,10 @@ TextureImporter:
       name: UI_tut_interact_2_4
       rect:
         serializedVersion: 2
-        x: 563
-        y: 202
-        width: 68
-        height: 109
+        x: 747
+        y: 209
+        width: 78
+        height: 120
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -246,10 +237,10 @@ TextureImporter:
       name: UI_tut_interact_2_5
       rect:
         serializedVersion: 2
-        x: 627
-        y: 206
-        width: 65
-        height: 99
+        x: 839
+        y: 204
+        width: 93
+        height: 127
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -268,10 +259,10 @@ TextureImporter:
       name: UI_tut_interact_2_6
       rect:
         serializedVersion: 2
-        x: 689
-        y: 203
-        width: 76
-        height: 104
+        x: 938
+        y: 198
+        width: 95
+        height: 131
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -290,10 +281,10 @@ TextureImporter:
       name: UI_tut_interact_2_7
       rect:
         serializedVersion: 2
-        x: 756
-        y: 221
-        width: 110
-        height: 98
+        x: 1029
+        y: 203
+        width: 72
+        height: 122
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -312,10 +303,10 @@ TextureImporter:
       name: UI_tut_interact_2_8
       rect:
         serializedVersion: 2
-        x: 854
-        y: 286
-        width: 28
-        height: 33
+        x: 1112
+        y: 201
+        width: 95
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -326,72 +317,6 @@ TextureImporter:
       bones: []
       spriteID: a8793b802377d1f50800000000000000
       internalID: 6853765264705820554
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_tut_interact_2_9
-      rect:
-        serializedVersion: 2
-        x: 926
-        y: 0
-        width: 487
-        height: 493
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2e8fdc4554cd4770800000000000000
-      internalID: 8596743134361128492
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_tut_interact_2_10
-      rect:
-        serializedVersion: 2
-        x: 508
-        y: 207
-        width: 31
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 800d5b46d9148db40800000000000000
-      internalID: 5465190292069404680
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: UI_tut_interact_2_11
-      rect:
-        serializedVersion: 2
-        x: 851
-        y: 206
-        width: 32
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 259bd81f0182d5c50800000000000000
-      internalID: 6655519877560645970
       vertices: []
       indices: 
       edges: []
@@ -412,8 +337,6 @@ TextureImporter:
     nameFileIdTable:
       UI_tut_interact_2_0: 915106005347901646
       UI_tut_interact_2_1: -2487697617070172533
-      UI_tut_interact_2_10: 5465190292069404680
-      UI_tut_interact_2_11: 6655519877560645970
       UI_tut_interact_2_2: -210405959218286688
       UI_tut_interact_2_3: 8740143472158972734
       UI_tut_interact_2_4: -4331634738179314770
@@ -421,7 +344,6 @@ TextureImporter:
       UI_tut_interact_2_6: -7649665506864854484
       UI_tut_interact_2_7: 3417032257235260377
       UI_tut_interact_2_8: 6853765264705820554
-      UI_tut_interact_2_9: 8596743134361128492
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
