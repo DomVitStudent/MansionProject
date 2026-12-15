@@ -414,6 +414,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ---MainMenu UI---
       objectReference: {fileID: 0}
+    - target: {fileID: 2334329447668724835, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
+      propertyPath: m_fontSize
+      value: 29.9
+      objectReference: {fileID: 0}
     - target: {fileID: 7100758445232644126, guid: 1c4c24730d0299446a5b2aa936a54943, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -551,18 +555,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4360131011782603581, guid: da8d266cfaa0672488e42d74f9c4d62d, type: 3}
-      propertyPath: cursors.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4360131011782603581, guid: da8d266cfaa0672488e42d74f9c4d62d, type: 3}
-      propertyPath: cursors.Array.data[1].mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4360131011782603581, guid: da8d266cfaa0672488e42d74f9c4d62d, type: 3}
-      propertyPath: cursors.Array.data[1].texture
-      value: 
-      objectReference: {fileID: 2800000, guid: 5b0fad639b81747439416f97977a4509, type: 3}
     - target: {fileID: 4422651189628207794, guid: da8d266cfaa0672488e42d74f9c4d62d, type: 3}
       propertyPath: m_Name
       value: CursorManager

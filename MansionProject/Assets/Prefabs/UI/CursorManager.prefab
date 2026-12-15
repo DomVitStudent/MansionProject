@@ -46,8 +46,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CursorManager
   cursors:
   - mode: 0
-    texture: {fileID: 2800000, guid: 7ddcc3dace126ee47bf18f29c3470031, type: 3}
+    texture: {fileID: 2800000, guid: 316293d78b7d24cb4af0f79c8e117f41, type: 3}
     origin: {x: 0, y: 0}
   - mode: 1
-    texture: {fileID: 2800000, guid: 5b0fad639b81747439416f97977a4509, type: 3}
+    texture: {fileID: 2800000, guid: 8310db1b5545a4ba3998c66295b537b3, type: 3}
     origin: {x: 0, y: 0}
