@@ -457,11 +457,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 35bc2c86297896344b963a141f3bf97e, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "It\u2019s ferociously guarding a feather duster. : Let
@@ -1103,11 +1103,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 9c315e5d9026e344f8d2f3fcb6d13c63, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "Will you let me pet you now..? : ... : Naaaaw, you\u2019re
@@ -1337,7 +1337,7 @@ GameObject:
   - component: {fileID: 176553829}
   - component: {fileID: 176553828}
   m_Layer: 0
-  m_Name: Painting 3
+  m_Name: Umberto
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1421,11 +1421,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 85d06f14ff763824ebae0f42a2a44b6a, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "A picture of an old guy with a beard. : The inscription
@@ -1499,6 +1499,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Window
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: da0d5c6ddcb0beb4d9bcb1939ce24d64, type: 2}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: interactDialogue.Array.size
       value: 4
@@ -2507,7 +2511,7 @@ GameObject:
   - component: {fileID: 381235396}
   - component: {fileID: 381235395}
   m_Layer: 0
-  m_Name: Painting 1
+  m_Name: Lesya
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2591,11 +2595,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 2ea5b373e271f8b458bc9c08b832a198, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "An old picture of a lady with pretty necklaces. : The
@@ -2861,11 +2865,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: d6de534362c7bcd4c88350266a25ed53, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "A cozy pink bed. I wish I could just sleep all day\u2026 "
@@ -3397,11 +3401,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: cd515c8dc05c60f4aa43de35819ce578, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "Hey buddy! Awww, I\u2019ve missed you. : Y\u2019know,
@@ -3441,11 +3445,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 075ae3ba464ab7c4d89776c192c5b043, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "Here you go, kitty. : Woah, you swallowed the mushrooms
@@ -3618,6 +3622,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Window (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: da0d5c6ddcb0beb4d9bcb1939ce24d64, type: 2}
     - target: {fileID: 3092337800134249833, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0752
@@ -3942,6 +3950,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bowl
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: 6fc5e6a197ed2fa4bbc9fbf88b0238e2, type: 2}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: interactDialogue.Array.size
       value: 2
@@ -5045,6 +5057,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Table
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: 4933a4276e304e3449f853c2dcb453a0, type: 2}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'interactDialogue.Array.data[0]'
       value: A coffee table in mahogany. Fancy.
@@ -6925,11 +6941,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: b8eab9e293f042948b8c51f6d35a08ad, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 'Ermm... theres too much dust : *cough, cough*'
@@ -7022,6 +7038,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: NextDoor
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: 77f80f98d4c89e048b1abaaf1b647be9, type: 2}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: interactDialogue.Array.size
       value: 2
@@ -7452,7 +7472,7 @@ GameObject:
   - component: {fileID: 1144495023}
   - component: {fileID: 1144495022}
   m_Layer: 0
-  m_Name: Painting 2
+  m_Name: Agatha
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7536,11 +7556,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 11d76a68980748b48a1a7660ea5ee3ed, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "A picture of a lady with pointy glasses. : The inscription
@@ -10114,11 +10134,11 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 2c08715c77bb7334dab08cbaee947ee4, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: Oh hey, the door opened. Way to go, me!
@@ -10670,11 +10690,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: d163ba6ab9a0f61428d787b10f778388, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "A sparkly red collar that reads \u201CKartoplya\u201D.
@@ -10927,11 +10947,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 5875df8b2e8192a419523f2e89edbc3f, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "\u201CAnother other is the \u201CSphinx\u201D, an Other
@@ -11012,6 +11032,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Diplom
       objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: interactDialogue
+      value: 
+      objectReference: {fileID: 11400000, guid: 61226581d8371a5448876c2e94707fac, type: 2}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: interactDialogue.Array.size
       value: 3
@@ -11558,11 +11582,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: af1553d35182fcc47b90c766026d64e4, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "\"An \u201COther\u201D, is a category of occult beings
@@ -12430,11 +12454,11 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: ecee4b2305b323440853ea049907a385, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "\"An Other known as a \u201CDreamer\u201D is typically
@@ -13972,11 +13996,11 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 6842174}
         m_TargetAssemblyTypeName: Dialogue, Assembly-CSharp
-        m_MethodName: InteractDialogue
-        m_Mode: 5
+        m_MethodName: StartDialogue
+        m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgument: {fileID: 11400000, guid: 2e1c94b2e86f31245bc61dcd963fb545, type: 2}
+          m_ObjectArgumentAssemblyTypeName: ConversationData, Assembly-CSharp
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: "Alright, time to\u2026 dust something! : ...God that

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0af51c6880552743a13a4f5a72c2920, type: 3}
+  m_Name: Food Bowl
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationData
+  lines:
+  - dialogueText: A bowl with pieces of mushroom left.
+    portrait: {fileID: 0}
+  - dialogueText: "Ugh\u2026 I don\u2019t get how you can like eating these, Kartoplya\u2026"
+    portrait: {fileID: 0}
