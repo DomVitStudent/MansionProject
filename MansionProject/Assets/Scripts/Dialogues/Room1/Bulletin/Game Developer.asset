@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: A picture of a man holding a game cartridge.
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CMetroid\u201D. Hey, that\u2019s the game I was talking to
       dad about!"
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
   - dialogueText: ...Maybe he does notice my interests?
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
