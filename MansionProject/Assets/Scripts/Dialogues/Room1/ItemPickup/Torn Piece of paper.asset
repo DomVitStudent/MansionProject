@@ -15,4 +15,4 @@ MonoBehaviour:
   lines:
   - dialogueText: "A torn piece of paper. Strange, I can\u2019t read what\u2019s
       on it."
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}

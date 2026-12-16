@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: Hey, a piece of paper!
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
   - dialogueText: 
     portrait: {fileID: 0}
