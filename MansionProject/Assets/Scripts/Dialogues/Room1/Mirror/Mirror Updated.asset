@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: I can make out the words now!
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
   - dialogueText: "\u201CThe key lies under the duck.\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
   - dialogueText: ...What the hell is that supposed to mean?
-    portrait: {fileID: 0}
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
