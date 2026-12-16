@@ -15,12 +15,12 @@ MonoBehaviour:
   lines:
   - dialogueText: "\u201CAn \u201COther\u201D, is a category of occult beings that
       are characterized by their supernatural abilities and odd appearances.\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201COthers are rarely seen by humans, but seem to have a higher
       appearance rate near radioactive substances.\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CThis evidence is inconclusive though, I will update when
       I gather more field research. - A.L\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u2026What the\u2026?"
-    portrait: {fileID: 0}
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}

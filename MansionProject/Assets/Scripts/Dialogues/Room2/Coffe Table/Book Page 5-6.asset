@@ -15,17 +15,17 @@ MonoBehaviour:
   lines:
   - dialogueText: "\u201CAnother other is the \u201CSphinx\u201D, an Other that strongly
       resembles a cat. The differences lie in three aspects:\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CThe first is their appearance, where their size is much
       larger than the average housecat. Their fur is pitch black, glittering like
       the night sky, and their three eyes looks like amethysts\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CThe second is their diet, which mainly consists of mushrooms
       and water. There\u2019s also evidence that supports that they use a simple
       form of photosynthesis to gain energy\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CThe third is their supernatural ability, where their \u201Cpurrs\u201D
       provide a soothing, sleeping effect to the people nearby. - A.L\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u2026Wait, what? Does this mean\u2026?"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}

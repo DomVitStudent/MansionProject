@@ -15,12 +15,12 @@ MonoBehaviour:
   lines:
   - dialogueText: "\u201CAn Other known as a \u201CDreamer\u201D is typically categorized
       by moving around during the night.\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CThey stop by different people sleeping, and take a peek
       into their dream out of pure curiosity. They do not seem to mean any harm.\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "\u201CIn sightings and popular culture, they have been mistakenly
       called \u201CSleep Paralysis Demons\u201D. - A.L\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "Is this real\u2026?"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
