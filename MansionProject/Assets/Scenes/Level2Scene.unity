@@ -3757,11 +3757,11 @@ MonoBehaviour:
   - {x: 0, y: 0, z: -67.547}
   - {x: 0, y: 0, z: -107.797}
   radioChannels:
-  - {fileID: 8300000, guid: 068f106801ef1a44785545c95a6ba8cb, type: 3}
-  - {fileID: 8300000, guid: 7f16333ff28b4a544b1331a611471d78, type: 3}
-  - {fileID: 8300000, guid: 2f74f1b6d4160e04181c8bccfc2adb1d, type: 3}
-  - {fileID: 8300000, guid: b24544479f6553149a8f241a1bdc07af, type: 3}
   - {fileID: 0}
+  - {fileID: 8300000, guid: ba0d99919c1910140bc887ca7ad21086, type: 3}
+  - {fileID: 8300000, guid: 1a1d03a9a9c413a47b8ccb2f1e317278, type: 3}
+  - {fileID: 8300000, guid: 3b7061f930b156746a905f8b136795ca, type: 3}
+  - {fileID: 8300000, guid: aff3f69f01bb62a4fb2551add9b7d08f, type: 3}
   - {fileID: 0}
 --- !u!82 &534696742
 AudioSource:
@@ -3776,13 +3776,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.04
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 162
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -4986,7 +4986,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5673199725656346599, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
