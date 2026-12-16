@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: A picture of a lady with pointy glasses.
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "The inscription reads: \u201CAgatha Christie\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "She looks sharp\u2026 I wouldn\u2019t cross her."
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}

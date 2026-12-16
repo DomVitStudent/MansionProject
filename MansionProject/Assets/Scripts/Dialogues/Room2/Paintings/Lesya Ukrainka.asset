@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: An old picture of a lady with a pretty necklace.
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "The inscription reads: \u201CLesya Ukrainka\u201D"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "I wonder why she\u2019s framed here?"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
