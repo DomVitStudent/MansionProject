@@ -14,15 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
   - dialogueText: "Hey buddy! Awww, I\u2019ve missed you."
-    portrait: {fileID: 0}
+    portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
   - dialogueText: "Y\u2019know, dad\u2019s been really weird recently\u2026"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: "Ugh. He\u2019s so frustrating when he\u2019s like this! All secretive
       and stuff."
-    portrait: {fileID: 0}
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
   - dialogueText: "Come here, you. I think I need a hug right now\u2026"
-    portrait: {fileID: 0}
+    portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
   - dialogueText: OW! No biting, bad Kartoplya!
-    portrait: {fileID: 0}
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
   - dialogueText: Why are you so grumpy?
-    portrait: {fileID: 0}
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
