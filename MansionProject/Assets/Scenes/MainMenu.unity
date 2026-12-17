@@ -254,7 +254,7 @@ GameObject:
   - component: {fileID: 784717914}
   - component: {fileID: 784717913}
   m_Layer: 0
-  m_Name: main meniu_0
+  m_Name: main meniu_bild
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
