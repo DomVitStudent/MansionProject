@@ -32,23 +32,20 @@ public class PlayerInteract : MonoBehaviour
             currentTarget.Interact();
         }
     }
-    private void OnTriggerEnter2D(Collider2D collision)
-    { 
-        if (collision.GetComponent<Interactable>() != null)
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+        if (currentTarget == null && collision.TryGetComponent(out Interactable interactable))
         {
+            currentTarget = interactable;
             OnPlayerEnter.Invoke();
-            currentTarget = collision.GetComponent<Interactable>();
         }
-        
-      
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (currentTarget != null)
+        if (currentTarget != null && collision.gameObject == currentTarget.gameObject)
         {
             currentTarget = null;
             OnPlayerExit.Invoke();
-          
         }
     }
     public void DisableInteraction()
