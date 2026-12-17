@@ -1,6 +1,7 @@
 using NUnit.Framework;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public enum Scenes
@@ -21,9 +22,14 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private Image fadeImage;
     [SerializeField] private CanvasGroup canvasGroup;
 
+
+    [Header("Level Start")]
+    public UnityEvent OnStart;
+
     private void Start()
     {
-        StartCoroutine(BlackFade(1, 0, 3, 0));
+        StartCoroutine(BlackFade(1, 0, 3, 0)); 
+        OnStart?.Invoke();
     }
 
     public void ChangeScene()
@@ -36,7 +42,7 @@ public class SceneChanger : MonoBehaviour
         {
             yield return StartCoroutine(BlackFade(0, 1, 3, 0));
         }
-        SceneManager.LoadScene(targetScene.ToString());
+        SceneManager.LoadScene(targetScene.ToString()); 
     } 
 
     private IEnumerator BlackFade(float strAlpha, float endAlpha, float duration, float delayBeforeFade)

@@ -10112,6 +10112,9 @@ MonoBehaviour:
   targetScene: 0
   fadeImage: {fileID: 784210652}
   canvasGroup: {fileID: 6961759574952142729}
+  OnStart:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &1289774922
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15287,11 +15290,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3383684883005070223, guid: e8c56358d4674064a9eb796f1dd645b0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -2.23
       objectReference: {fileID: 0}
     - target: {fileID: 3383684883005070223, guid: e8c56358d4674064a9eb796f1dd645b0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -3.26
       objectReference: {fileID: 0}
     - target: {fileID: 3383684883005070223, guid: e8c56358d4674064a9eb796f1dd645b0, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15570,6 +15573,38 @@ PrefabInstance:
     - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
       propertyPath: targetScene
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 6842174}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: StartDialogue
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Dialogue, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 11400000, guid: e30cfea5f612401469a2bef50181cb93, type: 2}
+    - target: {fileID: 3881920760436046540, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
+      propertyPath: OnStart.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: ConversationData, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 5581015847532847719, guid: 356e0a63337c6894f9e2ce701503d911, type: 3}
       propertyPath: m_SortingOrder

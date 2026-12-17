@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Dust
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
-  - dialogueText: 'Ermm... theres too much dust : *cough, cough*'
+  - dialogueText: Ermm... theres too much dust  *cough, cough*
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
