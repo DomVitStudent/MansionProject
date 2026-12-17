@@ -15,15 +15,22 @@ MonoBehaviour:
   lines:
   - dialogueText: "Daaaad, let me in! It\u2019s freezing out here!"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: "\u2026"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: "What\u2019s taking him so long?"
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: Daaaa-
     portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
+    eventID: 
   - dialogueText: Whuh- ow!
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: "What is\u2026 happening?"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: "\u2026Dad? \u2026Help\u2026"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: StartCutscenePart3

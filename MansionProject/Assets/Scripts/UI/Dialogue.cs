@@ -20,10 +20,11 @@ public class Dialogue : MonoBehaviour
     public static bool IsActive { get; private set; }
     private DialogueLine[] currentLines;
     private int currentIndex = 0;
-    [SerializeField] private bool isCutscene = false;
 
     public static Action OnDialogueStart;
     public static Action OnDialogueEnd;
+
+    public static Action<string> OnDialogueEvent;
 
     [Header("Typewriter effect")]
     private AudioSource audioSource;
@@ -61,6 +62,10 @@ public class Dialogue : MonoBehaviour
 
     public void NextDialogue()
     {
+        DialogueLine finishedLine = currentLines[currentIndex];
+
+    
+
         if (currentIndex < currentLines.Length - 1)
         {
             currentIndex++;
@@ -69,6 +74,11 @@ public class Dialogue : MonoBehaviour
         else
         {
             StartCoroutine(EndDialogueRoutine());
+        }
+
+        if (finishedLine.eventID != "")
+        {
+            OnDialogueEvent?.Invoke(finishedLine.eventID);
         }
     }
 
@@ -101,6 +111,8 @@ public class Dialogue : MonoBehaviour
         if (_typingCoroutine != null)
             StopCoroutine(_typingCoroutine);
 
+      
+
         if (portraitImage != null)
         {
             if (line.portrait != null)
@@ -114,7 +126,6 @@ public class Dialogue : MonoBehaviour
             }
         }
 
-        // Update Text
         TextBox.text = line.dialogueText;
         TextBox.maxVisibleCharacters = 0;
         TextBox.ForceMeshUpdate();
@@ -152,7 +163,7 @@ public class Dialogue : MonoBehaviour
 
     void Update()
     {
-        if ((Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Mouse0)) && IsActive && !isCutscene)
+        if ((Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Mouse0)) && IsActive )
         {
             if (_typingCoroutine != null)
             {

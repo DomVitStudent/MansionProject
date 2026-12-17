@@ -226,6 +226,7 @@ GameObject:
   - component: {fileID: 6467648862377260738}
   - component: {fileID: 1059543848964931188}
   - component: {fileID: 2937582526682797302}
+  - component: {fileID: 3949707789726454782}
   m_Layer: 5
   m_Name: DialogUI
   m_TagString: Untagged
@@ -430,6 +431,19 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &3949707789726454782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3578684025053877598}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2438e6d17491cd44fb39182fd1ca1ba5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationEventHandler
+  sceneEvents: []
 --- !u!1 &4277446159179675784
 GameObject:
   m_ObjectHideFlags: 0

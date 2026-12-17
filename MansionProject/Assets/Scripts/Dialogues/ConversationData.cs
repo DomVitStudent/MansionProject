@@ -7,6 +7,9 @@ public struct DialogueLine
     [TextArea(3, 5)]
     public string dialogueText;
     public Sprite portrait;
+
+    public string eventID;
+
 }
 
 [CreateAssetMenu(fileName = "NewConversation", menuName = "Dialogue")]

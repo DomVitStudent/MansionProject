@@ -15,13 +15,19 @@ MonoBehaviour:
   lines:
   - dialogueText: "\u2026Mhmghhm\u2026 "
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: "\u2026Dad\u2026?"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: Whuh! What happened?! Where am I?!
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: "What the\u2026?"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: "Is this\u2026 dad\u2019s bedroom?"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: "I\u2019ve never been allowed in here before\u2026 "
     portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
+    eventID: StartCutscenePart4
