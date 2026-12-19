@@ -10,16 +10,21 @@ public class PlayerMovement : MonoBehaviour // modifierad skript av https://www.
     private Vector2 playerInput;
     [SerializeField] private int movementLocks = 0;
     private Rigidbody2D rb;
-  
 
-    void Awake()
+    private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        Dialogue.OnDialogueStart += DisableMovement; 
+    }
+
+
+    private void OnEnable()
+    {
+        movementLocks = 0;
+        Dialogue.OnDialogueStart += DisableMovement;
         Dialogue.OnDialogueEnd += EnableMovement;
-        PanelView.OnPanelOpen += DisableMovement; 
+        PanelView.OnPanelOpen += DisableMovement;
         PanelView.OnPanelClose += EnableMovement;
-    } 
+    }
     private void OnDestroy()
     {
         Dialogue.OnDialogueStart -= DisableMovement;
@@ -36,7 +41,7 @@ public class PlayerMovement : MonoBehaviour // modifierad skript av https://www.
     }
     private void FixedUpdate()
     { 
-        if (movementLocks == 0)
+        if (movementLocks <= 0)
         {
             rb.linearVelocity = playerInput * playerSpeed * Time.deltaTime;
             RotatePlayer();

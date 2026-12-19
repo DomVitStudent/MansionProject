@@ -34,5 +34,6 @@ public class Interactable : MonoBehaviour //gjord av edward
            
         }
         OnInteract.Invoke();
+        Debug.Log("Interacted");
     } 
 }

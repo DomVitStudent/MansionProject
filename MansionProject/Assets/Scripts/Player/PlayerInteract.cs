@@ -11,8 +11,9 @@ public class PlayerInteract : MonoBehaviour
     public UnityEvent OnPlayerEnter;
     public UnityEvent OnPlayerExit;
     // Start is called once before the first execution of Update after the MonoBehaviour is created 
-    private void Start()
-    {
+    private void OnEnable()
+    { 
+        interactLocks = 0;
         Dialogue.OnDialogueStart += DisableInteraction;
         Dialogue.OnDialogueEnd += EnableInteraction;
         PanelView.OnPanelOpen += DisableInteraction;
@@ -27,7 +28,7 @@ public class PlayerInteract : MonoBehaviour
     }
     private void Update()
     {
-        if (Input.GetKeyDown(InteractKey) && currentTarget != null && interactLocks <= 0) //dialogen fast i en loop om vi trycker på e under dialog
+        if (Input.GetKeyDown(InteractKey) && currentTarget != null && interactLocks <= 0 && !Dialogue.IsActive)
         {
             currentTarget.Interact();
         }

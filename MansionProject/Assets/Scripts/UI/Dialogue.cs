@@ -100,10 +100,16 @@ public class Dialogue : MonoBehaviour
             StopCoroutine(_typingCoroutine);
             _typingCoroutine = null;
         }
+
+        bool wasActive = IsActive; 
         currentIndex = 0;
         IsActive = false;
         currentLines = null;
-        OnDialogueEnd?.Invoke();
+
+        if (wasActive)
+        {
+            OnDialogueEnd?.Invoke();
+        }
     }
 
     private void ShowLine(DialogueLine line)
