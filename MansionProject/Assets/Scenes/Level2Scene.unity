@@ -1614,7 +1614,7 @@ PrefabInstance:
     - target: {fileID: 2415956041419779794, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+      objectReference: {fileID: -876546973899608171, guid: 374c56a55a9f69b4388bf5e9c432f374, type: 3}
     - target: {fileID: 3092337800134249833, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.6874613
@@ -12150,7 +12150,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: -876546973899608171, guid: 374c56a55a9f69b4388bf5e9c432f374, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

@@ -168,7 +168,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: -876546973899608171, guid: fbfd1c451606b504a91efbd8ae9e6b15, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -454,8 +454,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e0380199fb1e624f91616db2abc049b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
-  interactDialogue:
-  - Test
+  interactDialogue: {fileID: 0}
   OnInteract:
     m_PersistentCalls:
       m_Calls:
@@ -472,6 +471,8 @@ MonoBehaviour:
           m_BoolArgument: 1
         m_CallState: 2
   playDialogueOnce: 0
+  spriteRenderer: {fileID: 2415956041419779794}
+  outlineThickness: 0.005
 --- !u!1001 &7716202578882645826
 PrefabInstance:
   m_ObjectHideFlags: 0

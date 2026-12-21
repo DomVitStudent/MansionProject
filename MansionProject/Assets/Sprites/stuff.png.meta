@@ -62,7 +62,7 @@ TextureImporter:
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
-  spriteExtrude: 1
+  spriteExtrude: 5
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
@@ -144,10 +144,10 @@ TextureImporter:
       name: stuff_0
       rect:
         serializedVersion: 2
-        x: 62
-        y: 861
-        width: 245
-        height: 287
+        x: 41
+        y: 849
+        width: 280
+        height: 292
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,10 +166,10 @@ TextureImporter:
       name: stuff_1
       rect:
         serializedVersion: 2
-        x: 392
-        y: 900
-        width: 285
-        height: 109
+        x: 377
+        y: 891
+        width: 303
+        height: 127
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -188,10 +188,10 @@ TextureImporter:
       name: stuff_2
       rect:
         serializedVersion: 2
-        x: 740
-        y: 903
-        width: 367
-        height: 109
+        x: 731
+        y: 891
+        width: 396
+        height: 132
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -210,10 +210,10 @@ TextureImporter:
       name: stuff_3
       rect:
         serializedVersion: 2
-        x: 441
-        y: 632
-        width: 131
-        height: 195
+        x: 432
+        y: 619
+        width: 157
+        height: 220
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,10 +232,10 @@ TextureImporter:
       name: stuff_4
       rect:
         serializedVersion: 2
-        x: 689
-        y: 663
-        width: 131
-        height: 157
+        x: 683
+        y: 646
+        width: 153
+        height: 180
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -246,28 +246,6 @@ TextureImporter:
       bones: []
       spriteID: 9dd0d02d3b47095f0800000000000000
       internalID: -751972822098833959
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: stuff_5
-      rect:
-        serializedVersion: 2
-        x: 692
-        y: 655
-        width: 8
-        height: 6
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 39b558ad0f44d5510800000000000000
-      internalID: 1539462448879590291
       vertices: []
       indices: 
       edges: []

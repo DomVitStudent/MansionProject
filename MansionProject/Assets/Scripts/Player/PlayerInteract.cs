@@ -38,6 +38,7 @@ public class PlayerInteract : MonoBehaviour
         if (currentTarget == null && collision.TryGetComponent(out Interactable interactable))
         {
             currentTarget = interactable;
+            currentTarget.SetHighlight(true);
             OnPlayerEnter.Invoke();
         }
     }
@@ -45,7 +46,9 @@ public class PlayerInteract : MonoBehaviour
     {
         if (currentTarget != null && collision.gameObject == currentTarget.gameObject)
         {
+            currentTarget.SetHighlight(false);
             currentTarget = null;
+        
             OnPlayerExit.Invoke();
         }
     }
