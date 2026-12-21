@@ -40,13 +40,10 @@ public class Dialogue : MonoBehaviour
 
     private void Start()
     {
-        // Note: Make sure Interactable.OnStart also passes ConversationData!
         Interactable.OnStart += StartDialogue;
         audioSource = GetComponent<AudioSource>();
         dialogueHolder.SetActive(false);
     }
-
-    // Updated to accept ConversationData
     public void StartDialogue(ConversationData conversation)
     {
         if (conversation == null || conversation.lines.Length == 0) return;

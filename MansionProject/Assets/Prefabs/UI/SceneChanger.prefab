@@ -119,6 +119,9 @@ MonoBehaviour:
   targetScene: 2
   fadeImage: {fileID: 6737484578618778207}
   canvasGroup: {fileID: 8493842024685389433}
+  OnStart:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!225 &8493842024685389433
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -190,7 +193,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:

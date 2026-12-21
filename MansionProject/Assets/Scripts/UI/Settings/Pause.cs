@@ -36,4 +36,8 @@ public class PauseMenu : MonoBehaviour
         Time.timeScale = 0; 
         isPaused = true;
     }
+    private void OnDestroy()
+    {
+        Resume();
+    }
 }

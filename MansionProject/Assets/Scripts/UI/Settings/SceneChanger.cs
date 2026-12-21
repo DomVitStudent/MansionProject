@@ -22,50 +22,70 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private Image fadeImage;
     [SerializeField] private CanvasGroup canvasGroup;
 
-
     [Header("Level Start")]
     public UnityEvent OnStart;
 
+    private Coroutine activeFadeCoroutine;
+    private bool isTransitioning = false;
+
     private void Start()
     {
-        StartCoroutine(BlackFade(1, 0, 3, 0)); 
+        // Ensure the fade image never blocks UI clicks (optional, or set in Inspector)
+        if (fadeImage != null) fadeImage.raycastTarget = false;
+        if (canvasGroup != null) canvasGroup.blocksRaycasts = false;
+
+        activeFadeCoroutine = StartCoroutine(BlackFade(1f, 0f, 3f, 0f));
         OnStart?.Invoke();
     }
 
     public void ChangeScene()
     {
-        StartCoroutine( StartSceneChangeTransition());
+
+        if (isTransitioning) return;
+        isTransitioning = true;
+
+        StartCoroutine(StartSceneChangeTransition());
     }
+
     private IEnumerator StartSceneChangeTransition()
-    {  
-        if (fadeImage != null)
+    {
+        if (fadeImage != null && canvasGroup != null)
         {
-            yield return StartCoroutine(BlackFade(0, 1, 3, 0));
+
+            if (activeFadeCoroutine != null)
+            {
+                StopCoroutine(activeFadeCoroutine);
+            }
+            activeFadeCoroutine = StartCoroutine(BlackFade(canvasGroup.alpha, 1f, 3f, 0f));
+            yield return activeFadeCoroutine;
         }
-        SceneManager.LoadScene(targetScene.ToString()); 
-    } 
+
+        SceneManager.LoadScene(targetScene.ToString());
+    }
 
     private IEnumerator BlackFade(float strAlpha, float endAlpha, float duration, float delayBeforeFade)
     {
-        Debug.Log("starting fade");
         fadeImage.enabled = true;
         canvasGroup.alpha = strAlpha;
-        yield return null;
-        yield return new WaitForSeconds(delayBeforeFade);
-        float timeElapsed = 0;
-            while (timeElapsed < duration)
-        { 
+
+        if (delayBeforeFade > 0f)
+        {
+            yield return new WaitForSecondsRealtime(delayBeforeFade);
+        }
+
+        float timeElapsed = 0f;
+        while (timeElapsed < duration)
+        {
             timeElapsed += Time.unscaledDeltaTime;
-            float fadePercentage = timeElapsed/duration; 
-            fadePercentage = Mathf.Clamp01(fadePercentage); 
+            float fadePercentage = Mathf.Clamp01(timeElapsed / duration);
             canvasGroup.alpha = Mathf.Lerp(strAlpha, endAlpha, fadePercentage);
             yield return null;
         }
 
-        canvasGroup.alpha = endAlpha; 
-        if (endAlpha <= 0)
+        canvasGroup.alpha = endAlpha;
+        if (endAlpha <= 0f)
         {
-            fadeImage.enabled =false;
+            fadeImage.enabled = false;
         }
     }
 }
