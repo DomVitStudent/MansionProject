@@ -3,7 +3,7 @@ using UnityEngine.Events;
 
 public class PlayerInteract : MonoBehaviour
 {
-    private static KeyCode InteractKey = KeyCode.E;
+    private static KeyCode InteractKey = KeyCode.Mouse0;
     [SerializeField] private int interactLocks = 0;
 
     private Interactable currentTarget;
