@@ -11,7 +11,12 @@ public class PauseMenu : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-      
+            if (PanelView.ActivePuzzle != null)
+            {
+                PanelView.ActivePuzzle.Close();
+                return;
+            }
+
             if (isPaused)
             {
             
