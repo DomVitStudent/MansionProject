@@ -20,8 +20,8 @@ MonoBehaviour:
       here today."
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
     eventID: 
-  - dialogueText: "I mean, Kartoplyas food won\u2019t run out for another two weeks.
-      Why do I need to pick the mushrooms now?"
+  - dialogueText: I mean, we won't run out for another two weeks. Why do I need to
+      pick the mushrooms now?
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
     eventID: 
   - dialogueText: "\u2026"

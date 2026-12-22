@@ -13,7 +13,12 @@ MonoBehaviour:
   m_Name: Room2Start
   m_EditorClassIdentifier: Assembly-CSharp::ConversationData
   lines:
-  - dialogueText: "\u2026and hello new weird room."
+  - dialogueText: Is this... the living room?
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
+  - dialogueText: 'Why is all the furniture moved? '
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: "Goddamn it dad, what\u2019s your game here?"
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 

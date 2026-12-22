@@ -15,5 +15,7 @@ MonoBehaviour:
   lines:
   - dialogueText: "It\u2019s me."
     portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
-  - dialogueText: ...I wonder if other girls my age wear this?
+    eventID: 
+  - dialogueText: ...I wonder if other girls my age wear these sorts of clothes?
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 

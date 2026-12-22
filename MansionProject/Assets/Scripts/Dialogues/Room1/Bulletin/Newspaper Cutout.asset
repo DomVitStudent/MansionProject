@@ -15,9 +15,13 @@ MonoBehaviour:
   lines:
   - dialogueText: "There\u2019s a section of a newspaper here.\r\n"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
-  - dialogueText: "\u201C03/10/1986, ORDER TO EVACUATE\"\r\n"
+    eventID: 
+  - dialogueText: "\u201C03/05/1986, ORDER TO EVACUATE\"\r\n"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
+    eventID: 
   - dialogueText: The rest has been torn off.
     portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
   - dialogueText: "...Thankfully, me and dad didn\u2019t have to move.\r\n"
     portrait: {fileID: -4494413006731347147, guid: 2890bf7b302fe6143b425adbcade5c8a, type: 3}
+    eventID: 

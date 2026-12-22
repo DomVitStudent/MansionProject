@@ -15,5 +15,4 @@ MonoBehaviour:
   lines:
   - dialogueText: "What\u2019s a picture like this doing here?"
     portrait: {fileID: 7865070742118310243, guid: 811c133a0b093f74db2080f47e0d37a8, type: 3}
-  - dialogueText: "Dad must\u2019ve lost it\u2026"
-    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
