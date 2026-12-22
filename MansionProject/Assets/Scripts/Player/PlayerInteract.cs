@@ -26,9 +26,18 @@ public class PlayerInteract : MonoBehaviour
         PanelView.OnPanelOpen -= DisableInteraction;
         PanelView.OnPanelClose -= EnableInteraction;
     }
+    /*
     private void Update()
     {
         if (Input.GetKeyDown(InteractKey) && currentTarget != null && interactLocks <= 0 && !Dialogue.IsActive)
+        {
+            currentTarget.Interact();
+        }
+    } 
+    */
+    public void Interact()
+    {
+        if (currentTarget != null && interactLocks <= 0 && !Dialogue.IsActive)
         {
             currentTarget.Interact();
         }

@@ -3140,11 +3140,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1035508638087038865, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 1.9140625
+      value: 2.1875
       objectReference: {fileID: 0}
     - target: {fileID: 1035508638087038865, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 2.2421875
+      value: 2.28125
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Size.x
@@ -3733,6 +3733,10 @@ PrefabInstance:
     - target: {fileID: 1891858284714007426, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Name
       value: Window (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
+      propertyPath: spriteRenderer
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 2028425574787863857, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: interactDialogue
@@ -5945,6 +5949,34 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1293206281}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerInteract, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1076798329420104026, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 1222785326823205024, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -6591,7 +6623,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -6603,19 +6635,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: InteractDialogue
+      value: StartDialogue
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Dialogue, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
+      propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 11400000, guid: 9f3c85f5c7236e14dbc164d2bac9b225, type: 2}
+    - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
       value: I should maybe use this on a specific object instead...
       objectReference: {fileID: 0}
     - target: {fileID: 8144881121232813794, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: OnWrongItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
+      value: ConversationData, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8207100801235011882, guid: ede9ca99f2304d94dbc2f9e56aa70aab, type: 3}
       propertyPath: m_AnchorMax.y
@@ -7072,11 +7108,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1035508638087038865, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 1.9140625
+      value: 2.1875
       objectReference: {fileID: 0}
     - target: {fileID: 1035508638087038865, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 2.2421875
+      value: 2.28125
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Size.x
