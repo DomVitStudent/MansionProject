@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0af51c6880552743a13a4f5a72c2920, type: 3}
+  m_Name: EndingCutscene
+  m_EditorClassIdentifier: Assembly-CSharp::ConversationData
+  lines:
+  - dialogueText: "Natalka\u2026 I see you managed to clear all my challenges."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026and faster than I expected."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: I- what?
+    portrait: {fileID: -6205279484450723977, guid: 6ad59eb0239ddda4d8b0b0407ce99786, type: 3}
+    eventID: 
+  - dialogueText: "\u2026Nataliya\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "What the hell, dad! What\u2019s all this about?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Puzzles, radiation, monsters!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "You- In your goddamn books it says that you\u2019ve researched
+      this stuff for years, and you never told me!"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "It says that Kartoplya\u2019s not\u2026 not normal? What\u2019s
+      that supposed to mean?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "What have you been hiding from me?! I\u2019m your daughter, goddamnit!"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026Dad?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026Natalka, you\u2019ve grown so much."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: When I adopted you, you were just two years old.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: 'But oh, I saw it back then as well. That flame, that curiosity
+      in your eyes. '
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: I was the same.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: 'I began suspecting that something was odd with the world when
+      I was your age. '
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: My research consumed me, and I started noticing a pattern.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "A pattern between radioactive outbreaks and the sightings of what
+      I would come to call: \u201COthers\u201D."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: After I got my degree, I settled a safe distance from the nearest
+      nuclear plant, the one here in Pripyat.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "But it got\u2026 lonely. Empty rooms, hallways, no one to talk
+      to."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026And then I met you."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026Dad\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: But even though you cured my loneliness, nothing could cure my
+      fear.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: My fear that I was introducing you to a world you were not ready
+      for.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "So the research was hidden, and the oddities you were surrounded
+      by growing up were masked as \u201Cnormal\u201D."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026Kartoplya."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Yes, Kartoplya, amongst other things.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: As you grew older, your natural instinct was to question things.
+      You truly have the mind of a scientist!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "Ahem\u2026 I wanted to see if you were ready to join me in the
+      world of occult biology. "
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: So I assorted a series of tests and, well, you did it!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "I am\u2026 sorry, if these tests proved to be too straining, mentally
+      and\u2026 emotionally. "
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "No, that\u2019s not it."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: ..!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "I\u2019m excited about this, I really am. What you\u2019re saying
+      is true, I do have\u2026 the mind of a scientist."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "But\u2026 How can I trust you after this? How can I trust anything?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "Nataliya\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "You\u2019ve lied to me, my entire life. Everything I have ever
+      known is a lie! Even my best friend isn\u2019t what I thought it was!"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "Sweetheart\u2026 Just because Kartoplya\u2019s different doesn\u2019t
+      mean it\u2019s not your friend. "
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: I- I know, I just-
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "What do I do now? I just feel so lost\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: I understand, Natalka. I will do my best to be a better father
+      to you.
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "And\u2026 I\u2019m sorry if you have a hard time trusting me after
+      this."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "I\u2026 did you even love me?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Of course, sweetheart! Oh, I will not tolerate such nonsense!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: 'You are my entire world. And though I do harbor a deep love for
+      the occult, it is nothing compared to my love for you. '
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: This was all a way for me to combine my greatest joys in the world,
+      to introduce you to the world of occult biology!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "Could you maybe\u2026 show me some of your research?"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "I don\u2019t want to see everything, not at once."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "But\u2026 I\u2019d be lying if I said I wasn\u2019t curious."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "And\u2026 I wanna see what it is that you love so much. To see
+      if I can love it as well."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: ..!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Oh, my darling. You are too kind!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Come now, I must show you this fascinating fluorescent moss I found!
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026Hehe, okay."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026"
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Dad?
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: Yes, sweetheart?
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: "\u2026I love you."
+    portrait: {fileID: 0}
+    eventID: 
+  - dialogueText: I love you too, Natalka.
+    portrait: {fileID: 0}
+    eventID: EndCutscene
