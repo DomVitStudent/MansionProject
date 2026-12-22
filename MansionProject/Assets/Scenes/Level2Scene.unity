@@ -5082,19 +5082,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Size.x
-      value: 0.6256418
+      value: 0.69874364
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Size.y
-      value: 0.9530802
+      value: 1.0410725
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Offset.x
-      value: 0.055151224
+      value: 0.09170213
       objectReference: {fileID: 0}
     - target: {fileID: 1324559597658382700, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Offset.y
-      value: -0.041253924
+      value: -0.0265885
       objectReference: {fileID: 0}
     - target: {fileID: 1891858284714007426, guid: 409af4d195cfc8341977676357338427, type: 3}
       propertyPath: m_Name
