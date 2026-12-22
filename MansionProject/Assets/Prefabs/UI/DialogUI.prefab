@@ -331,7 +331,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   dialogueHolder: {fileID: 8424369712018145048}
   portraitImage: {fileID: 7870280964000969184}
-  isCutscene: 0
   charactersPerSecond: 20
   TextBox: {fileID: 5732009631290367542}
 --- !u!82 &2937582526682797302
@@ -347,7 +346,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b24544479f6553149a8f241a1bdc07af, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.3
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
